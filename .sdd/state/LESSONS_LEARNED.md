@@ -5,3 +5,4 @@
 > O `eval_gate.py` injeta automaticamente até 5 lições aplicáveis ao Manifesto no `approve-files` e no `check-review`.
 
 - [*] Sempre testar renderização real da rota/superfície alterada, sem mockar a regra principal sob teste.
+- [*] Nunca commitar durante /sdd-build: o commit limpa a arvore e invalida build_fingerprint; commit so via finalize-story.
