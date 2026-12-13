@@ -157,9 +157,9 @@ const DICT = {
     en: 'Irreversible anonymization and',
     es: 'Anonimización irreversible y',
   },
-  'tarjamento de PDFs até 99% mais rápido': {
-    en: 'PDF redaction up to 99% faster',
-    es: 'tachado de PDF hasta un 99% más rápido',
+  'tarjamento de Documentos até 99% mais rápido': {
+    en: 'document redaction up to 99% faster',
+    es: 'tachado de documentos hasta un 99% más rápido',
   },
   'com IA.': { en: 'with AI.', es: 'con IA.' },
   'Testar a IA Gratuitamente': { en: 'Try AI for Free', es: 'Probar la IA Gratis' },
