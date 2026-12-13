@@ -504,6 +504,7 @@ a {
   font-weight: 800;
   line-height: 1.09;
   letter-spacing: -0.035em;
+  text-align: justify;
 }
 
 .hero-title-accent {
@@ -519,6 +520,7 @@ a {
   color: #cbd5e1;
   line-height: 1.72;
   max-width: 570px;
+  text-align: justify;
 }
 
 .hero-lead strong {

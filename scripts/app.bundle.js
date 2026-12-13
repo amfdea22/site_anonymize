@@ -2107,7 +2107,7 @@ function renderHero(simState) {
           </p>
 
           <div class="hero-cta-row">
-            <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="demo">
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="demo">
               ${icon('calendar', 17)}
               Agendar Demonstração
             </button>
