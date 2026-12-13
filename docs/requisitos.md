@@ -11,7 +11,7 @@
 | Status | ID | Fatia Vertical (Objetivo) | Prioridade | Depende de |
 | :---: | :--- | :--- | :---: | :--- |
 | `[x]` | `US-000` | Walking skeleton de qualidade: `package.json` com scripts `build`/`dev`/`test`, pasta `tests/` com smoke do bundle e do servidor, runner verde | Crítica | — |
-| `[ ]` | `US-001` | Formulários blindados: honeypot + hCaptcha + timeout (`AbortController`) no Web3Forms, com estado de sucesso/erro acessível e teste do fluxo | Alta | `US-000` |
+| `[~]` | `US-001` | Formulários blindados: honeypot + hCaptcha + timeout (`AbortController`) no Web3Forms, com estado de sucesso/erro acessível e teste do fluxo | Alta | `US-000` |
 | `[ ]` | `US-002` | Modais acessíveis: focus trap, retorno de foco ao elemento de origem e fallback `<noscript>`, com teste de teclado | Média | `US-000` |
 | `[ ]` | `US-003` | SEO técnico: `robots.txt`, `sitemap.xml`, canonical, Open Graph/Twitter Cards e JSON-LD (`Organization`, `FAQPage`), com meta por idioma | Média | `US-000` |
 | `[ ]` | `US-004` | i18n completo: tradução de `placeholder`, `aria-label`, `title`, `meta description`/OG e `hreflang` para EN e ES, com teste de cobertura | Média | `US-000` |
