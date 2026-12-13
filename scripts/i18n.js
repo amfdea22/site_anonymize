@@ -162,7 +162,6 @@ const DICT = {
     es: 'tachado de documentos hasta un 99% más rápido',
   },
   'com IA.': { en: 'with AI.', es: 'con IA.' },
-  'Testar a IA Gratuitamente': { en: 'Try AI for Free', es: 'Probar la IA Gratis' },
   'Agendar Demonstração': { en: 'Schedule a Demo', es: 'Agendar Demostración' },
   'menos trabalho manual em processos e PDFs': {
     en: 'less manual work on case files and PDFs',
@@ -204,7 +203,6 @@ const DICT = {
     en: 'Built for high-compliance regulatory teams',
     es: 'Diseñado para equipos de alta exigencia regulatoria',
   },
-  'Engenharia & API': { en: 'Engineering & API', es: 'Ingeniería y API' },
 
   // Cost & ROI Calculator (Autoral ANONYMIZE)
   'Diagnóstico de Risco & Retorno Operacional': {
@@ -251,18 +249,16 @@ const DICT = {
 
   // Modular Suite & Multiformat (Autoral ANONYMIZE)
   'Arquitetura Modular ANONYMIZE': { en: 'ANONYMIZE Modular Architecture', es: 'Arquitectura Modular ANONYMIZE' },
-  'Da ingestão à publicação segura: 5 módulos integrados': {
-    en: 'From ingestion to safe publication: 5 integrated modules',
-    es: 'De la ingesta a la publicación segura: 5 módulos integrados',
+  'Da ingestão à publicação segura: 4 módulos integrados': {
+    en: 'From ingestion to safe publication: 4 integrated modules',
+    es: 'De la ingesta a la publicación segura: 4 módulos integrados',
   },
   'NÚCLEO DE PRIVACIDADE': { en: 'PRIVACY CORE', es: 'NÚCLEO DE PRIVACIDAD' },
-  'LEITURA CONTROLADA': { en: 'CONTROLLED VIEWING', es: 'LECTURA CONTROLADA' },
   'DIGITALIZAÇÃO EM ESCALA': { en: 'AT-SCALE OCR', es: 'DIGITALIZACIÓN A ESCALA' },
   'CONSULTA PRIVADA • RAG': { en: 'PRIVATE Q&A • RAG', es: 'CONSULTA PRIVADA • RAG' },
   'ESTRUTURAÇÃO': { en: 'STRUCTURING', es: 'ESTRUCTURACIÓN' },
   'Motor de Sanitização Irreversível': { en: 'Irreversible Sanitization Engine', es: 'Motor de Sanitización Irreversible' },
-  'Leitor Seguro de Autos': { en: 'Secure Case File Reader', es: 'Lector Seguro de Expedientes' },
-  'Reconhecimento Óptico (OCR) Neural': { en: 'Neural Optical Recognition (OCR)', es: 'Reconocimiento Óptico (OCR) Neuronal' },
+  'Reconhecimento Óptico (OCR)': { en: 'Optical Character Recognition (OCR)', es: 'Reconocimiento Óptico (OCR)' },
   'Assistente Documental Privado': { en: 'Private Document Assistant', es: 'Asistente Documental Privado' },
   'Estruturador de Dados por IA': { en: 'AI Data Structurer', es: 'Estructurador de Datos por IA' },
   'Abrir simulador ao vivo': { en: 'Open live simulator', es: 'Abrir simulador en vivo' },

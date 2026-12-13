@@ -216,10 +216,6 @@ export function renderHero(simState) {
           </p>
 
           <div class="hero-cta-row">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup">
-              Testar a IA Gratuitamente
-              ${icon('arrow-right', 18)}
-            </button>
             <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="demo">
               ${icon('calendar', 17)}
               Agendar Demonstração
@@ -372,7 +368,6 @@ export function renderHero(simState) {
           <span class="trust-pill">${icon('scale', 14, '#38bdf8')} Jurídico &amp; PJe/SEI</span>
           <span class="trust-pill">${icon('shield-check', 14, '#38bdf8')} Compliance &amp; DPO</span>
           <span class="trust-pill">${icon('file-search', 14, '#38bdf8')} Saúde &amp; Financeiro</span>
-          <span class="trust-pill">${icon('fingerprint', 14, '#38bdf8')} Engenharia &amp; API</span>
         </div>
       </div>
     </div>
@@ -1178,11 +1173,15 @@ export function renderPlans(annual) {
                   )
                   .join('')}
               </ul>
-              <button type="button" class="btn ${plan.highlighted ? 'btn-primary' : 'btn-outline-dark'}"
+              ${
+                plan.ctaLabel
+                  ? `<button type="button" class="btn ${plan.highlighted ? 'btn-primary' : 'btn-outline-dark'}"
                 style="width:100%" data-open-modal="${plan.ctaAction}">
                 ${esc(plan.ctaLabel)}
                 ${icon('arrow-right', 16)}
-              </button>
+              </button>`
+                  : ''
+              }
             </article>`
           ).join('')}
         </div>
@@ -1300,10 +1299,6 @@ export function renderInstitutionalCta() {
             </p>
 
             <div style="display:flex;flex-wrap:wrap;gap:12px">
-              <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup">
-                Testar a IA Gratuitamente
-                ${icon('arrow-right', 18)}
-              </button>
               <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="demo">
                 ${icon('calendar', 17)}
                 Falar com um Especialista

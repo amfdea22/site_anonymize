@@ -182,7 +182,7 @@ export function renderCostAndRoi(roiState) {
 }
 
 /**
- * Arquitetura Modular ANONYMIZE (5 Módulos primeiro) + Cobertura por Formato (ordem própria).
+ * Arquitetura Modular ANONYMIZE (4 Módulos primeiro) + Cobertura por Formato (ordem própria).
  * @returns {string}
  */
 export function renderMultiformatAndSuite() {
@@ -194,7 +194,7 @@ export function renderMultiformatAndSuite() {
             ${icon('sparkles', 14)}
             Arquitetura Modular ANONYMIZE
           </span>
-          <h2 class="section-title">Da ingestão à publicação segura: 5 módulos integrados</h2>
+          <h2 class="section-title">Da ingestão à publicação segura: 4 módulos integrados</h2>
           <p class="section-subtitle">
             Construa uma esteira completa de governança documental — da digitalização com OCR neural à
             consulta privada por IA local, extração estruturada e sanitização irreversível em nuvem brasileira ou on-premises.

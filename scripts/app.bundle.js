@@ -285,7 +285,6 @@ const DICT = {
     es: 'tachado de documentos hasta un 99% más rápido',
   },
   'com IA.': { en: 'with AI.', es: 'con IA.' },
-  'Testar a IA Gratuitamente': { en: 'Try AI for Free', es: 'Probar la IA Gratis' },
   'Agendar Demonstração': { en: 'Schedule a Demo', es: 'Agendar Demostración' },
   'menos trabalho manual em processos e PDFs': {
     en: 'less manual work on case files and PDFs',
@@ -327,7 +326,6 @@ const DICT = {
     en: 'Built for high-compliance regulatory teams',
     es: 'Diseñado para equipos de alta exigencia regulatoria',
   },
-  'Engenharia & API': { en: 'Engineering & API', es: 'Ingeniería y API' },
 
   // Cost & ROI Calculator (Autoral ANONYMIZE)
   'Diagnóstico de Risco & Retorno Operacional': {
@@ -374,18 +372,16 @@ const DICT = {
 
   // Modular Suite & Multiformat (Autoral ANONYMIZE)
   'Arquitetura Modular ANONYMIZE': { en: 'ANONYMIZE Modular Architecture', es: 'Arquitectura Modular ANONYMIZE' },
-  'Da ingestão à publicação segura: 5 módulos integrados': {
-    en: 'From ingestion to safe publication: 5 integrated modules',
-    es: 'De la ingesta a la publicación segura: 5 módulos integrados',
+  'Da ingestão à publicação segura: 4 módulos integrados': {
+    en: 'From ingestion to safe publication: 4 integrated modules',
+    es: 'De la ingesta a la publicación segura: 4 módulos integrados',
   },
   'NÚCLEO DE PRIVACIDADE': { en: 'PRIVACY CORE', es: 'NÚCLEO DE PRIVACIDAD' },
-  'LEITURA CONTROLADA': { en: 'CONTROLLED VIEWING', es: 'LECTURA CONTROLADA' },
   'DIGITALIZAÇÃO EM ESCALA': { en: 'AT-SCALE OCR', es: 'DIGITALIZACIÓN A ESCALA' },
   'CONSULTA PRIVADA • RAG': { en: 'PRIVATE Q&A • RAG', es: 'CONSULTA PRIVADA • RAG' },
   'ESTRUTURAÇÃO': { en: 'STRUCTURING', es: 'ESTRUCTURACIÓN' },
   'Motor de Sanitização Irreversível': { en: 'Irreversible Sanitization Engine', es: 'Motor de Sanitización Irreversible' },
-  'Leitor Seguro de Autos': { en: 'Secure Case File Reader', es: 'Lector Seguro de Expedientes' },
-  'Reconhecimento Óptico (OCR) Neural': { en: 'Neural Optical Recognition (OCR)', es: 'Reconocimiento Óptico (OCR) Neuronal' },
+  'Reconhecimento Óptico (OCR)': { en: 'Optical Character Recognition (OCR)', es: 'Reconocimiento Óptico (OCR)' },
   'Assistente Documental Privado': { en: 'Private Document Assistant', es: 'Asistente Documental Privado' },
   'Estruturador de Dados por IA': { en: 'AI Data Structurer', es: 'Estructurador de Datos por IA' },
   'Abrir simulador ao vivo': { en: 'Open live simulator', es: 'Abrir simulador en vivo' },
@@ -1407,8 +1403,6 @@ const PLAN_TIERS = [
     monthlyPrice: 'R$ 590',
     annualPrice: 'R$ 490',
     periodNote: '/mês • faturamento anual economiza 17%',
-    ctaLabel: 'Testar IA Gratuitamente',
-    ctaAction: 'signup',
     features: [
       'Até 5.000 páginas/mês em lote com fila prioritária',
       'IA para dados sensíveis (saúde/CID, menores, financeiro)',
@@ -1830,18 +1824,9 @@ const PRODUCT_SUITE = [
     cta: 'Abrir simulador ao vivo',
   },
   {
-    badge: 'LEITURA CONTROLADA',
-    iconName: 'file-search',
-    title: 'Leitor Seguro de Autos',
-    description:
-      'Visualização rápida de processos extensos no navegador ou em rede fechada (on-premises), com busca instantânea, controle por lotação e validação ICP-Brasil.',
-    href: '#implementacao',
-    cta: 'Explorar arquitetura',
-  },
-  {
     badge: 'DIGITALIZAÇÃO EM ESCALA',
     iconName: 'scan-text',
-    title: 'Reconhecimento Óptico (OCR) Neural',
+    title: 'Reconhecimento Óptico (OCR)',
     description:
       'Transforma lotes de imagens, carimbos e acervos físicos digitalizados em PDFs pesquisáveis de alta precisão — eliminando pontos cegos na busca e no tarjamento.',
     href: '#implementacao',
@@ -2122,10 +2107,6 @@ function renderHero(simState) {
           </p>
 
           <div class="hero-cta-row">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup">
-              Testar a IA Gratuitamente
-              ${icon('arrow-right', 18)}
-            </button>
             <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="demo">
               ${icon('calendar', 17)}
               Agendar Demonstração
@@ -2278,7 +2259,6 @@ function renderHero(simState) {
           <span class="trust-pill">${icon('scale', 14, '#38bdf8')} Jurídico &amp; PJe/SEI</span>
           <span class="trust-pill">${icon('shield-check', 14, '#38bdf8')} Compliance &amp; DPO</span>
           <span class="trust-pill">${icon('file-search', 14, '#38bdf8')} Saúde &amp; Financeiro</span>
-          <span class="trust-pill">${icon('fingerprint', 14, '#38bdf8')} Engenharia &amp; API</span>
         </div>
       </div>
     </div>
@@ -3084,11 +3064,15 @@ function renderPlans(annual) {
                   )
                   .join('')}
               </ul>
-              <button type="button" class="btn ${plan.highlighted ? 'btn-primary' : 'btn-outline-dark'}"
+              ${
+                plan.ctaLabel
+                  ? `<button type="button" class="btn ${plan.highlighted ? 'btn-primary' : 'btn-outline-dark'}"
                 style="width:100%" data-open-modal="${plan.ctaAction}">
                 ${esc(plan.ctaLabel)}
                 ${icon('arrow-right', 16)}
-              </button>
+              </button>`
+                  : ''
+              }
             </article>`
           ).join('')}
         </div>
@@ -3206,10 +3190,6 @@ function renderInstitutionalCta() {
             </p>
 
             <div style="display:flex;flex-wrap:wrap;gap:12px">
-              <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup">
-                Testar a IA Gratuitamente
-                ${icon('arrow-right', 18)}
-              </button>
               <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="demo">
                 ${icon('calendar', 17)}
                 Falar com um Especialista
@@ -3531,7 +3511,7 @@ function renderCostAndRoi(roiState) {
 }
 
 /**
- * Arquitetura Modular ANONYMIZE (5 Módulos primeiro) + Cobertura por Formato (ordem própria).
+ * Arquitetura Modular ANONYMIZE (4 Módulos primeiro) + Cobertura por Formato (ordem própria).
  * @returns {string}
  */
 function renderMultiformatAndSuite() {
@@ -3543,7 +3523,7 @@ function renderMultiformatAndSuite() {
             ${icon('sparkles', 14)}
             Arquitetura Modular ANONYMIZE
           </span>
-          <h2 class="section-title">Da ingestão à publicação segura: 5 módulos integrados</h2>
+          <h2 class="section-title">Da ingestão à publicação segura: 4 módulos integrados</h2>
           <p class="section-subtitle">
             Construa uma esteira completa de governança documental — da digitalização com OCR neural à
             consulta privada por IA local, extração estruturada e sanitização irreversível em nuvem brasileira ou on-premises.

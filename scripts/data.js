@@ -655,8 +655,6 @@ export const PLAN_TIERS = [
     monthlyPrice: 'R$ 590',
     annualPrice: 'R$ 490',
     periodNote: '/mês • faturamento anual economiza 17%',
-    ctaLabel: 'Testar IA Gratuitamente',
-    ctaAction: 'signup',
     features: [
       'Até 5.000 páginas/mês em lote com fila prioritária',
       'IA para dados sensíveis (saúde/CID, menores, financeiro)',
@@ -1078,18 +1076,9 @@ export const PRODUCT_SUITE = [
     cta: 'Abrir simulador ao vivo',
   },
   {
-    badge: 'LEITURA CONTROLADA',
-    iconName: 'file-search',
-    title: 'Leitor Seguro de Autos',
-    description:
-      'Visualização rápida de processos extensos no navegador ou em rede fechada (on-premises), com busca instantânea, controle por lotação e validação ICP-Brasil.',
-    href: '#implementacao',
-    cta: 'Explorar arquitetura',
-  },
-  {
     badge: 'DIGITALIZAÇÃO EM ESCALA',
     iconName: 'scan-text',
-    title: 'Reconhecimento Óptico (OCR) Neural',
+    title: 'Reconhecimento Óptico (OCR)',
     description:
       'Transforma lotes de imagens, carimbos e acervos físicos digitalizados em PDFs pesquisáveis de alta precisão — eliminando pontos cegos na busca e no tarjamento.',
     href: '#implementacao',
