@@ -280,9 +280,9 @@ const DICT = {
     en: 'Irreversible anonymization and',
     es: 'Anonimización irreversible y',
   },
-  'tarjamento de PDFs até 99% mais rápido': {
-    en: 'PDF redaction up to 99% faster',
-    es: 'tachado de PDF hasta un 99% más rápido',
+  'tarjamento de Documentos até 99% mais rápido': {
+    en: 'Document redaction up to 99% faster',
+    es: 'tachado de Documentos hasta un 99% más rápido',
   },
   'com IA.': { en: 'with AI.', es: 'con IA.' },
   'Testar a IA Gratuitamente': { en: 'Try AI for Free', es: 'Probar la IA Gratis' },
@@ -2111,13 +2111,13 @@ function renderHero(simState) {
 
           <h1 class="hero-title">
             Anonimização irreversível e
-            <span class="hero-title-accent">tarjamento de PDFs até 99% mais rápido</span> com IA.
+            <span class="hero-title-accent">tarjamento de Documentos até 99% mais rápido</span> com IA.
           </h1>
 
           <p class="hero-lead">
             Entenda como funciona a anonimização real de dados e proteja processos, contratos,
             laudos e ofícios com <strong>remoção definitiva da camada de texto</strong>,
-            <strong>OCR neural integrado</strong> e <strong>trilha de auditoria criptográfica</strong> —
+            <strong>OCR integrado</strong> e <strong>trilha de auditoria criptográfica</strong> —
             cumprindo a transparência da LAI sem risco de vazamento ou reidentificação indireta.
           </p>
 
