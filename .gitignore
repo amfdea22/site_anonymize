@@ -1,0 +1,21 @@
+# Arquivos de referência e temporários
+referencias/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# SDD:BEGIN v7.3.1
+.sdd/state/.sdd-state.json
+.sdd/state/.sdd-code-map.json
+.sdd/state/.sdd-code-graph.json
+.sdd/state/.sdd-telemetry.jsonl
+.sdd/state/.sdd-smoke-targets.json
+.sdd/state/smoke-failures/
+.sdd-legacy-backup/
+design-prototypes/
+# SDD:END
+
+# Python bytecode (scripts do SDD)
+__pycache__/
+*.pyc
