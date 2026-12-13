@@ -15,11 +15,11 @@ test('botao do hero usa a variante primaria azul', () => {
   assert.ok(row.includes('Agendar Demonstração'), 'texto do botao do hero mudou');
 });
 
-test('hero justifica titulo e paragrafo de apoio', () => {
+test('hero justifica apenas o paragrafo de apoio', () => {
   const title = block('\\.hero-title');
   const lead = block('\\.hero-lead');
   assert.ok(title, 'bloco .hero-title nao encontrado no CSS');
   assert.ok(lead, 'bloco .hero-lead nao encontrado no CSS');
-  assert.match(title[1], /text-align:\s*justify/, '.hero-title sem justify');
-  assert.match(lead[1], /text-align:\s*justify/, '.hero-lead sem justify');
+  assert.doesNotMatch(title[1], /text-align:\s*justify/, '.hero-title nao deve ser justificado');
+  assert.match(lead[1], /text-align:\s*justify/, '.hero-lead deve continuar justificado');
 });
