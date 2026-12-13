@@ -587,7 +587,7 @@ export const DATABASE_IMPLEMENTATION_STEPS = [
 export const DOCUMENT_IMPLEMENTATION_STEPS = [
   {
     step: '01',
-    title: 'Ingestão e OCR Neural de Documentos',
+    title: 'Ingestão e OCR de Documentos',
     summary:
       'Receber PDFs nativos, digitalizados, imagens ou autos completos (SEI/PJe), executando OCR de alta precisão para tornar legíveis carimbos, tabelas, rodapés e anexos.',
     deliverable: 'Documento Indexado com Coordenadas',
@@ -836,7 +836,7 @@ export const NAV_MENUS = {
             iconName: 'file-search',
           },
           {
-            title: 'OCR Neural de Acervos',
+            title: 'OCR de Acervos',
             desc: 'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.',
             href: '#suite-produtos',
             iconName: 'scan-text',

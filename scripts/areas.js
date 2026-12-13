@@ -196,7 +196,7 @@ export function renderMultiformatAndSuite() {
           </span>
           <h2 class="section-title">Da ingestão à publicação segura: 4 módulos integrados</h2>
           <p class="section-subtitle">
-            Construa uma esteira completa de governança documental — da digitalização com OCR neural à
+            Construa uma esteira completa de governança documental — da digitalização com OCR à
             consulta privada por IA local, extração estruturada e sanitização irreversível em nuvem brasileira ou on-premises.
           </p>
         </div>

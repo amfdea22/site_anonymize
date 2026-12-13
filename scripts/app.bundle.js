@@ -173,7 +173,7 @@ const DICT = {
     en: 'On-demand viewing of large case files, unit-based access control, and digital signatures.',
     es: 'Consulta bajo demanda de expedientes extensos, control por unidad y firma digital.',
   },
-  'OCR Neural de Acervos': { en: 'Neural Archive OCR', es: 'OCR Neuronal de Archivos' },
+  'OCR de Acervos': { en: 'Archive OCR', es: 'OCR de Archivos' },
   'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.': {
     en: 'Scanned documents and images batch-converted into searchable PDFs.',
     es: 'Documentos escaneados e imágenes convertidos por lotes en PDF buscables.',
@@ -1335,7 +1335,7 @@ const DATABASE_IMPLEMENTATION_STEPS = [
 const DOCUMENT_IMPLEMENTATION_STEPS = [
   {
     step: '01',
-    title: 'Ingestão e OCR Neural de Documentos',
+    title: 'Ingestão e OCR de Documentos',
     summary:
       'Receber PDFs nativos, digitalizados, imagens ou autos completos (SEI/PJe), executando OCR de alta precisão para tornar legíveis carimbos, tabelas, rodapés e anexos.',
     deliverable: 'Documento Indexado com Coordenadas',
@@ -1584,7 +1584,7 @@ const NAV_MENUS = {
             iconName: 'file-search',
           },
           {
-            title: 'OCR Neural de Acervos',
+            title: 'OCR de Acervos',
             desc: 'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.',
             href: '#suite-produtos',
             iconName: 'scan-text',
@@ -2237,7 +2237,7 @@ function renderHero(simState) {
           <div class="sim-audit-footer">
             <span style="display:inline-flex;align-items:center;gap:6px">
               ${icon('scan-text', 13, '#38bdf8')}
-              OCR Neural + ${activeCount}/6 entidades selecionadas
+              OCR + ${activeCount}/6 entidades selecionadas
             </span>
             <span style="display:inline-flex;align-items:center;gap:6px">
               ${
@@ -3180,7 +3180,7 @@ function renderInstitutionalCta() {
             <p style="margin:0 0 16px;color:#cbd5e1;font-size:1.02rem;line-height:1.7">
               A <strong>ANONYMIZE</strong> nasceu para eliminar o dilema entre velocidade operacional
               e rigor jurídico. Unimos inteligência artificial especializada no contexto legal
-              brasileiro, OCR neural de alta precisão e sanitização estrutural irreversível de PDFs
+              brasileiro, OCR de alta precisão e sanitização estrutural irreversível de PDFs
               para que organizações públicas e privadas cumpram a LGPD e a LAI em escala — com
               governança ponta a ponta e zero vazamento na camada de texto.
             </p>
@@ -3525,7 +3525,7 @@ function renderMultiformatAndSuite() {
           </span>
           <h2 class="section-title">Da ingestão à publicação segura: 4 módulos integrados</h2>
           <p class="section-subtitle">
-            Construa uma esteira completa de governança documental — da digitalização com OCR neural à
+            Construa uma esteira completa de governança documental — da digitalização com OCR à
             consulta privada por IA local, extração estruturada e sanitização irreversível em nuvem brasileira ou on-premises.
           </p>
         </div>
@@ -3831,7 +3831,7 @@ function renderModal(modalState) {
   const configs = {
     signup: {
       title: 'Criar conta grátis na ANONYMIZE',
-      subtitle: `Solicitação direcionada para ${TARGET_EMAIL} • Teste com até 50 páginas/mês e OCR neural.`,
+      subtitle: `Solicitação direcionada para ${TARGET_EMAIL} • Teste com até 50 páginas/mês e OCR.`,
       body: submittedMessage
         ? renderSubmittedView(
             submittedStatus === 'fallback'

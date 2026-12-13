@@ -50,7 +50,7 @@ const DICT = {
     en: 'On-demand viewing of large case files, unit-based access control, and digital signatures.',
     es: 'Consulta bajo demanda de expedientes extensos, control por unidad y firma digital.',
   },
-  'OCR Neural de Acervos': { en: 'Neural Archive OCR', es: 'OCR Neuronal de Archivos' },
+  'OCR de Acervos': { en: 'Archive OCR', es: 'OCR de Archivos' },
   'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.': {
     en: 'Scanned documents and images batch-converted into searchable PDFs.',
     es: 'Documentos escaneados e imágenes convertidos por lotes en PDF buscables.',

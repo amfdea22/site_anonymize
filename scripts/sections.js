@@ -346,7 +346,7 @@ export function renderHero(simState) {
           <div class="sim-audit-footer">
             <span style="display:inline-flex;align-items:center;gap:6px">
               ${icon('scan-text', 13, '#38bdf8')}
-              OCR Neural + ${activeCount}/6 entidades selecionadas
+              OCR + ${activeCount}/6 entidades selecionadas
             </span>
             <span style="display:inline-flex;align-items:center;gap:6px">
               ${
@@ -1289,7 +1289,7 @@ export function renderInstitutionalCta() {
             <p style="margin:0 0 16px;color:#cbd5e1;font-size:1.02rem;line-height:1.7">
               A <strong>ANONYMIZE</strong> nasceu para eliminar o dilema entre velocidade operacional
               e rigor jurídico. Unimos inteligência artificial especializada no contexto legal
-              brasileiro, OCR neural de alta precisão e sanitização estrutural irreversível de PDFs
+              brasileiro, OCR de alta precisão e sanitização estrutural irreversível de PDFs
               para que organizações públicas e privadas cumpram a LGPD e a LAI em escala — com
               governança ponta a ponta e zero vazamento na camada de texto.
             </p>
