@@ -164,44 +164,19 @@ const DICT = {
   'Novo': { en: 'New', es: 'Nuevo' },
   'Interativo': { en: 'Interactive', es: 'Interactivo' },
   'Tarjamento Irreversível': { en: 'Irreversible Redaction', es: 'Tachado Irreversible' },
-  'Ocultação definitiva em PDFs, textos, áudios e planilhas com auditoria.': {
-    en: 'Permanent redaction across PDFs, texts, audio, and spreadsheets with audit trail.',
-    es: 'Ocultación definitiva en PDF, textos, audios y hojas de cálculo con auditoría.',
-  },
-  'Visualizador Seguro de Processos': { en: 'Secure Case File Viewer', es: 'Visor Seguro de Expedientes' },
-  'Consulta sob demanda de autos extensos, controle por unidade e ICP-Brasil.': {
-    en: 'On-demand viewing of large case files, unit-based access control, and digital signatures.',
-    es: 'Consulta bajo demanda de expedientes extensos, control por unidad y firma digital.',
+  'Ocultação definitiva em PDFs, textos, docs, docx e planilhas com auditoria.': {
+    en: 'Permanent redaction across PDFs, texts, doc, docx, and spreadsheets with audit trail.',
+    es: 'Ocultación definitiva en PDF, textos, doc, docx y hojas de cálculo con auditoría.',
   },
   'OCR de Acervos': { en: 'Archive OCR', es: 'OCR de Archivos' },
   'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.': {
     en: 'Scanned documents and images batch-converted into searchable PDFs.',
     es: 'Documentos escaneados e imágenes convertidos por lotes en PDF buscables.',
   },
-  'IA Conversacional (RAG Local)': { en: 'Conversational AI (Local RAG)', es: 'IA Conversacional (RAG Local)' },
-  'Pergunte aos autos e receba respostas fundamentadas sem expor dados.': {
-    en: 'Ask questions to case files and get grounded answers without exposing data.',
-    es: 'Consulta expedientes y obtén respuestas fundamentadas sin exponer datos.',
-  },
-  'Extração Estruturada com IA': { en: 'AI Structured Extraction', es: 'Extracción Estructurada con IA' },
-  'Transforme lotes de PDFs, notas e espelhos em planilhas, CSV ou JSON.': {
-    en: 'Turn batches of PDFs, invoices, and reports into spreadsheets, CSV, or JSON.',
-    es: 'Transforma lotes de PDF, facturas e informes en hojas de cálculo, CSV o JSON.',
-  },
   'Anonimização Multiformato': { en: 'Multi-Format Anonymization', es: 'Anonimización Multiformato' },
   'PDF, texto livre, áudio, Excel com k-anonimato e dados sintéticos.': {
     en: 'PDF, free text, audio, Excel with k-anonymity, and synthetic data.',
     es: 'PDF, texto libre, audio, Excel con k-anonimato y datos sintéticos.',
-  },
-  'Proxy para Portais e Sites': { en: 'Portal & Website Proxy', es: 'Proxy para Portales y Sitios' },
-  'Sanitize automaticamente todo PDF publicado no seu portal sem código.': {
-    en: 'Automatically sanitize every PDF published on your portal with zero code.',
-    es: 'Sanitiza automáticamente cada PDF publicado en tu portal sin programar.',
-  },
-  'API REST & Conectores Nuvem': { en: 'REST API & Cloud Connectors', es: 'API REST y Conectores Cloud' },
-  'Integração com SEI, PJe, Drive, OneDrive, SSO/SAML e Regex.': {
-    en: 'Integration with SEI, PJe, Drive, OneDrive, SSO/SAML, and Regex.',
-    es: 'Integración con SEI, PJe, Drive, OneDrive, SSO/SAML y Regex.',
   },
   'Simulador Interativo ao Vivo': { en: 'Live Interactive Simulator', es: 'Simulador Interactivo en Vivo' },
   'Compare tarja falsa vs. remoção real e teste o Ctrl+C na hora.': {
@@ -209,9 +184,9 @@ const DICT = {
     es: 'Compara el tachado falso frente a la eliminación real y prueba Ctrl+C al instante.',
   },
   'Órgãos Públicos & LAI': { en: 'Public Sector & FOI (LAI)', es: 'Sector Público y LAI' },
-  'Transparência ativa, e-SIC/Fala.BR, SEI e conformidade com a Lei 12.527/2011.': {
-    en: 'Active transparency, FOI requests, SEI workflows, and Law 12.527/2011 compliance.',
-    es: 'Transparencia activa, solicitudes LAI, SEI y cumplimiento de la Ley 12.527/2011.',
+  'Transparência ativa, SEI e conformidade com a Lei 12.527/2011.': {
+    en: 'Active transparency, SEI workflows, and Law 12.527/2011 compliance.',
+    es: 'Transparencia activa, SEI y cumplimiento de la Ley 12.527/2011.',
   },
   'Jurídico & Tribunais': { en: 'Legal & Courts', es: 'Jurídico y Tribunales' },
   'Petições, sentenças, acórdãos, PJe e contratos em due diligence.': {
@@ -372,18 +347,14 @@ const DICT = {
 
   // Modular Suite & Multiformat (Autoral ANONYMIZE)
   'Arquitetura Modular ANONYMIZE': { en: 'ANONYMIZE Modular Architecture', es: 'Arquitectura Modular ANONYMIZE' },
-  'Da ingestão à publicação segura: 4 módulos integrados': {
-    en: 'From ingestion to safe publication: 4 integrated modules',
-    es: 'De la ingesta a la publicación segura: 4 módulos integrados',
+  'Da ingestão à publicação segura: 2 módulos integrados': {
+    en: 'From ingestion to safe publication: 2 integrated modules',
+    es: 'De la ingesta a la publicación segura: 2 módulos integrados',
   },
   'NÚCLEO DE PRIVACIDADE': { en: 'PRIVACY CORE', es: 'NÚCLEO DE PRIVACIDAD' },
-  'DIGITALIZAÇÃO EM ESCALA': { en: 'AT-SCALE OCR', es: 'DIGITALIZACIÓN A ESCALA' },
-  'CONSULTA PRIVADA • RAG': { en: 'PRIVATE Q&A • RAG', es: 'CONSULTA PRIVADA • RAG' },
-  'ESTRUTURAÇÃO': { en: 'STRUCTURING', es: 'ESTRUCTURACIÓN' },
+  'CONSULTA PRIVADA': { en: 'PRIVATE Q&A', es: 'CONSULTA PRIVADA' },
   'Motor de Sanitização Irreversível': { en: 'Irreversible Sanitization Engine', es: 'Motor de Sanitización Irreversible' },
-  'Reconhecimento Óptico (OCR)': { en: 'Optical Character Recognition (OCR)', es: 'Reconocimiento Óptico (OCR)' },
   'Assistente Documental Privado': { en: 'Private Document Assistant', es: 'Asistente Documental Privado' },
-  'Estruturador de Dados por IA': { en: 'AI Data Structurer', es: 'Estructurador de Datos por IA' },
   'Abrir simulador ao vivo': { en: 'Open live simulator', es: 'Abrir simulador en vivo' },
   'Explorar arquitetura': { en: 'Explore architecture', es: 'Explorar arquitectura' },
   'Ver fluxo técnico': { en: 'View technical flow', es: 'Ver flujo técnico' },
@@ -795,7 +766,7 @@ function renderLanguageSwitcher(activeLang) {
  * @property {string} title
  * @property {string} summary
  * @property {string} deliverable
- * @property {string} technicalNote
+ * @property {string} [technicalNote]
  *
  * @typedef {Object} PlanTier
  * @property {string} id
@@ -1367,11 +1338,10 @@ const DOCUMENT_IMPLEMENTATION_STEPS = [
   },
   {
     step: '05',
-    title: 'Lote, API e Trilha de Auditoria',
+    title: 'Trilha de Auditoria',
     summary:
       'Processar centenas ou milhares de páginas simultaneamente com registro imutável de quem revisou, quais regras foram aplicadas, timestamp e hash SHA-256 do arquivo final.',
     deliverable: 'Relatório de Auditoria Criptográfica',
-    technicalNote: 'Integração nativa via API REST para fluxos do SEI, PJe, ERPs e GEDs.',
   },
 ];
 
@@ -1408,8 +1378,7 @@ const PLAN_TIERS = [
       'IA para dados sensíveis (saúde/CID, menores, financeiro)',
       'Regras customizadas por política interna e glossário próprio',
       'Trilha de auditoria completa com hash SHA-256 por documento',
-      'Perfis de revisão multiusuário com controle de aprovação',
-      'Suporte técnico especializado e canal DPO',
+      'Suporte técnico especializado',
     ],
   },
   {
@@ -1572,34 +1541,16 @@ const NAV_MENUS = {
         items: [
           {
             title: 'Tarjamento Irreversível',
-            desc: 'Ocultação definitiva em PDFs, textos, áudios e planilhas com auditoria.',
+            desc: 'Ocultação definitiva em PDFs, textos, docs, docx e planilhas com auditoria.',
             href: '#suite-produtos',
             iconName: 'shield-check',
             badge: 'Principal',
-          },
-          {
-            title: 'Visualizador Seguro de Processos',
-            desc: 'Consulta sob demanda de autos extensos, controle por unidade e ICP-Brasil.',
-            href: '#suite-produtos',
-            iconName: 'file-search',
           },
           {
             title: 'OCR de Acervos',
             desc: 'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.',
             href: '#suite-produtos',
             iconName: 'scan-text',
-          },
-          {
-            title: 'IA Conversacional (RAG Local)',
-            desc: 'Pergunte aos autos e receba respostas fundamentadas sem expor dados.',
-            href: '#suite-produtos',
-            iconName: 'bot',
-          },
-          {
-            title: 'Extração Estruturada com IA',
-            desc: 'Transforme lotes de PDFs, notas e espelhos em planilhas, CSV ou JSON.',
-            href: '#suite-produtos',
-            iconName: 'table',
           },
         ],
       },
@@ -1611,19 +1562,6 @@ const NAV_MENUS = {
             desc: 'PDF, texto livre, áudio, Excel com k-anonimato e dados sintéticos.',
             href: '#multiformato',
             iconName: 'layers',
-          },
-          {
-            title: 'Proxy para Portais e Sites',
-            desc: 'Sanitize automaticamente todo PDF publicado no seu portal sem código.',
-            href: '#proxy-portais',
-            iconName: 'globe',
-            badge: 'Novo',
-          },
-          {
-            title: 'API REST & Conectores Nuvem',
-            desc: 'Integração com SEI, PJe, Drive, OneDrive, SSO/SAML e Regex.',
-            href: '#integracoes',
-            iconName: 'plug',
           },
           {
             title: 'Simulador Interativo ao Vivo',
@@ -1643,7 +1581,7 @@ const NAV_MENUS = {
         items: [
           {
             title: 'Órgãos Públicos & LAI',
-            desc: 'Transparência ativa, e-SIC/Fala.BR, SEI e conformidade com a Lei 12.527/2011.',
+            desc: 'Transparência ativa, SEI e conformidade com a Lei 12.527/2011.',
             href: '#setor-publico',
             iconName: 'landmark',
           },
@@ -1811,7 +1749,7 @@ const MULTIFORMAT_CAPABILITIES = [
 ];
 
 /**
- * Arquitetura modular de 5 componentes da plataforma ANONYMIZE.
+ * Arquitetura modular de 2 componentes da plataforma ANONYMIZE.
  */
 const PRODUCT_SUITE = [
   {
@@ -1824,31 +1762,13 @@ const PRODUCT_SUITE = [
     cta: 'Abrir simulador ao vivo',
   },
   {
-    badge: 'DIGITALIZAÇÃO EM ESCALA',
-    iconName: 'scan-text',
-    title: 'Reconhecimento Óptico (OCR)',
-    description:
-      'Transforma lotes de imagens, carimbos e acervos físicos digitalizados em PDFs pesquisáveis de alta precisão — eliminando pontos cegos na busca e no tarjamento.',
-    href: '#implementacao',
-    cta: 'Ver fluxo técnico',
-  },
-  {
-    badge: 'CONSULTA PRIVADA • RAG',
+    badge: 'CONSULTA PRIVADA',
     iconName: 'bot',
     title: 'Assistente Documental Privado',
     description:
       'Consulte autos complexos em linguagem natural com respostas rastreadas por página — inclusive operando em modelos locais sem trafegar arquivos para nuvens externas.',
     href: '#planos',
     cta: 'Ver opções de implantação',
-  },
-  {
-    badge: 'ESTRUTURAÇÃO',
-    iconName: 'table',
-    title: 'Estruturador de Dados por IA',
-    description:
-      'Extrai campos críticos de contratos, ofícios, notas fiscais e espelhos em lote, entregando planilhas limpas, CSV ou JSON conforme o esquema da sua operação.',
-    href: '#integracoes',
-    cta: 'Conhecer integrações',
   },
 ];
 
@@ -2985,13 +2905,6 @@ function renderImplementationGuide(track) {
                 Em Documentos (PDF / SEI / PJe)
               </span>
             </button>
-            <button type="button" role="tab" aria-selected="${track === 'bancos'}"
-              class="segmented-btn${track === 'bancos' ? ' active' : ''}" data-impl-track="bancos">
-              <span style="display:inline-flex;align-items:center;gap:7px">
-                ${icon('database', 15)}
-                Em Bancos de Dados e Sistemas
-              </span>
-            </button>
           </div>
         </div>
 
@@ -3003,9 +2916,13 @@ function renderImplementationGuide(track) {
               <span class="impl-step-num">${esc(item.step)}</span>
               <h3>${esc(item.title)}</h3>
               <p>${esc(item.summary)}</p>
-              <p style="font-size:0.8rem;color:var(--text-muted);background:#f8fafc;padding:8px 10px;border-radius:8px;border:1px solid var(--border-light)">
+              ${
+                item.technicalNote
+                  ? `<p style="font-size:0.8rem;color:var(--text-muted);background:#f8fafc;padding:8px 10px;border-radius:8px;border:1px solid var(--border-light)">
                 ${esc(item.technicalNote)}
-              </p>
+              </p>`
+                  : ''
+              }
               <div class="impl-deliverable">
                 ${icon('check-circle', 13, '#0f766e')} ${esc(item.deliverable)}
               </div>
@@ -3523,7 +3440,7 @@ function renderMultiformatAndSuite() {
             ${icon('sparkles', 14)}
             Arquitetura Modular ANONYMIZE
           </span>
-          <h2 class="section-title">Da ingestão à publicação segura: 4 módulos integrados</h2>
+          <h2 class="section-title">Da ingestão à publicação segura: 2 módulos integrados</h2>
           <p class="section-subtitle">
             Construa uma esteira completa de governança documental — da digitalização com OCR à
             consulta privada por IA local, extração estruturada e sanitização irreversível em nuvem brasileira ou on-premises.
@@ -3548,41 +3465,11 @@ function renderMultiformatAndSuite() {
         </div>
       </div>
     </section>
-
-    <section id="multiformato" class="section-light">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow eyebrow-light">
-            ${icon('layers', 14)}
-            Cobertura Multicanal de Arquivos
-          </span>
-          <h2 class="section-title">Privacidade estrutural para cada formato da sua operação</h2>
-          <p class="section-subtitle">
-            Dados pessoais circulam em muito mais do que contratos PDF. Centralize regras de detecção,
-            k-anonimato tabular, proteção de voz e geração sintética sob uma mesma trilha de auditoria.
-          </p>
-        </div>
-
-        <div class="multiformat-grid">
-          ${MULTIFORMAT_CAPABILITIES.map(
-            (cap) => `
-            <article class="multiformat-card">
-              <span class="multiformat-cat">
-                ${icon(cap.iconName, 15)}
-                ${esc(cap.category)}
-              </span>
-              <h3>${esc(cap.title)}</h3>
-              <p>${esc(cap.description)}</p>
-            </article>`
-          ).join('')}
-        </div>
-      </div>
-    </section>
   `;
 }
 
 /**
- * Interoperabilidade Corporativa, Conectores Nuvem, SSO e Motor de Regras Regex.
+ * Catálogo de padrões brasileiros customizáveis (Regex).
  * @param {string} regexFilter
  * @returns {string}
  */
@@ -3596,154 +3483,54 @@ function renderIntegrationsAndRegex(regexFilter) {
   return `
     <section id="integracoes" class="section-light">
       <div class="container">
-        <div class="integrations-layout">
-          <div>
-            <span class="eyebrow eyebrow-light">
-              ${icon('plug', 14)}
-              Interoperabilidade &amp; Identidade
-            </span>
-            <h2 class="section-title">Interoperabilidade nativa com sua infraestrutura documental</h2>
-            <p class="section-subtitle">
-              A ANONYMIZE se acopla aos repositórios em nuvem, sistemas de processo eletrônico e
-              provedores de identidade corporativos sem criar cópias paralelas nem alterar sua governança de acesso.
-            </p>
-
-            <div class="cloud-grid">
-              ${CLOUD_INTEGRATIONS.map(
-                (cloud) => `
-                <div class="cloud-card">
-                  <strong>${esc(cloud.name)}</strong>
-                  <span>${esc(cloud.desc)}</span>
-                </div>`
-              ).join('')}
+        <div class="regex-panel" style="max-width:960px;margin:0 auto">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <div>
+              <span class="mono" style="font-size:0.72rem;color:var(--accent-blue);font-weight:700">DETECÇÃO HÍBRIDA: IA + REGEX</span>
+              <h3 style="margin:4px 0 0;font-size:1.18rem;font-weight:800">Catálogo de padrões brasileiros customizáveis</h3>
             </div>
-
-            <ul class="check-list" style="margin-bottom:24px">
-              <li>
-                ${icon('lock', 17, '#1d4ed8')}
-                <span><strong>Autenticação federada (Entra ID / SAML 2.0 / OIDC):</strong> controle de acesso por unidade organizacional e perfil de revisão.</span>
-              </li>
-              <li>
-                ${icon('terminal', 17, '#1d4ed8')}
-                <span><strong>API REST orientada a eventos:</strong> webhooks, filas em lote e manifesto JSON com evidência criptográfica SHA-256.</span>
-              </li>
-              <li>
-                ${icon('shield-check', 17, '#1d4ed8')}
-                <span><strong>Trilha auditável por operador e volume:</strong> histórico filtrável por período, regra aplicada e responsável pela aprovação.</span>
-              </li>
-            </ul>
-
-            <div style="display:flex;flex-wrap:wrap;gap:10px">
-              <button type="button" class="btn btn-dark-solid" data-open-modal="api-docs">
-                ${icon('code', 16)}
-                Ver exemplo da API REST
-              </button>
-              <button type="button" class="btn btn-outline-light" data-open-modal="demo">
-                Falar com engenharia de integração
-              </button>
-            </div>
+            <span class="status-pill status-positive" style="margin:0">Editável por política</span>
           </div>
 
-          <div class="regex-panel">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-              <div>
-                <span class="mono" style="font-size:0.72rem;color:var(--accent-blue);font-weight:700">DETECÇÃO HÍBRIDA: IA + REGEX</span>
-                <h3 style="margin:4px 0 0;font-size:1.18rem;font-weight:800">Catálogo de padrões brasileiros customizáveis</h3>
-              </div>
-              <span class="status-pill status-positive" style="margin:0">Editável por política</span>
-            </div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px" role="tablist" aria-label="Filtrar expressões regulares">
+            ${categories
+              .map(
+                (cat) => `
+              <button type="button" role="tab" aria-selected="${regexFilter === cat}"
+                class="segmented-btn${regexFilter === cat ? ' active' : ''}"
+                style="padding:6px 11px;font-size:0.76rem;border:1px solid var(--border-light)"
+                data-regex-filter="${cat}">
+                ${esc(cat)}
+              </button>`
+              )
+              .join('')}
+          </div>
 
-            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px" role="tablist" aria-label="Filtrar expressões regulares">
-              ${categories
-                .map(
-                  (cat) => `
-                <button type="button" role="tab" aria-selected="${regexFilter === cat}"
-                  class="segmented-btn${regexFilter === cat ? ' active' : ''}"
-                  style="padding:6px 11px;font-size:0.76rem;border:1px solid var(--border-light)"
-                  data-regex-filter="${cat}">
-                  ${esc(cat)}
-                </button>`
-                )
-                .join('')}
-            </div>
-
-            <div style="overflow-x:auto">
-              <table class="regex-table">
-                <thead>
+          <div style="overflow-x:auto">
+            <table class="regex-table">
+              <thead>
+                <tr>
+                  <th>Entidade</th>
+                  <th>Expressão Regular</th>
+                  <th>Exemplo</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${filtered
+                  .map(
+                    (rule) => `
                   <tr>
-                    <th>Entidade</th>
-                    <th>Expressão Regular</th>
-                    <th>Exemplo</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  ${filtered
-                    .map(
-                      (rule) => `
-                    <tr>
-                      <td>
-                        <strong>${esc(rule.name)}</strong>
-                        <div style="font-size:0.72rem;color:var(--text-muted)">${esc(rule.category)}</div>
-                      </td>
-                      <td><code class="regex-code">${esc(rule.pattern)}</code></td>
-                      <td class="mono" style="font-size:0.74rem;color:#0f766e">${esc(rule.sample)}</td>
-                    </tr>`
-                    )
-                    .join('')}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  `;
-}
-
-/**
- * Edge Privacy Gateway para Portais Públicos e Corporativos.
- * @returns {string}
- */
-function renderPortalProxy() {
-  return `
-    <section id="proxy-portais" class="section-white">
-      <div class="container">
-        <div class="proxy-shell">
-          <span class="eyebrow eyebrow-dark" style="margin-bottom:14px">
-            ${icon('globe', 14)}
-            Edge Privacy Gateway • Proteção em Trânsito
-          </span>
-          <h2 style="margin:0 auto 14px;max-width:760px;font-size:clamp(1.8rem,3.2vw,2.6rem);font-weight:800;letter-spacing:-0.03em;line-height:1.14">
-            Gateway de privacidade em borda para portais públicos e corporativos
-          </h2>
-          <p style="margin:0 auto;max-width:710px;color:#cbd5e1;font-size:1.02rem;line-height:1.7">
-            Intercepte e sanitize automaticamente PDFs servidos no seu portal de transparência ou site
-            institucional antes da entrega ao navegador — <strong>sem reescrever o backend nem migrar seu acervo histórico</strong>.
-          </p>
-
-          <div class="proxy-platforms" aria-label="Servidores e plataformas suportadas">
-            ${PROXY_PLATFORMS.map((p) => `<span class="proxy-platform-pill">${esc(p)}</span>`).join('')}
-          </div>
-
-          <div class="proxy-pillars">
-            ${PROXY_PILLARS.map(
-              (pillar) => `
-              <article class="proxy-pillar-card">
-                <span style="color:#00d4ff">${icon(pillar.iconName, 22, '#00d4ff')}</span>
-                <h3>${esc(pillar.title)}</h3>
-                <p>${esc(pillar.description)}</p>
-              </article>`
-            ).join('')}
-          </div>
-
-          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="demo">
-              Ativar gateway no meu portal ${icon('arrow-right', 18)}
-            </button>
-            <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="api-docs">
-              ${icon('terminal', 17)}
-              Especificação para desenvolvedores
-            </button>
+                    <td>
+                      <strong>${esc(rule.name)}</strong>
+                      <div style="font-size:0.72rem;color:var(--text-muted)">${esc(rule.category)}</div>
+                    </td>
+                    <td><code class="regex-code">${esc(rule.pattern)}</code></td>
+                    <td class="mono" style="font-size:0.74rem;color:#0f766e">${esc(rule.sample)}</td>
+                  </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -4180,7 +3967,6 @@ function renderAll() {
   mount('slot-redaction', renderDocumentRedaction(state.inspectPdfLayer));
   mount('slot-lai', renderLgpdPracticeLai());
   mount('slot-integrations', renderIntegrationsAndRegex(state.regexFilter));
-  mount('slot-proxy', renderPortalProxy());
   mount('slot-implementation', renderImplementationGuide(state.implTrack));
   mount('slot-plans', renderPlans(state.annualBilling));
   mount('slot-faq', renderFaq(state.faq));

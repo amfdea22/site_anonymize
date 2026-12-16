@@ -1094,13 +1094,6 @@ export function renderImplementationGuide(track) {
                 Em Documentos (PDF / SEI / PJe)
               </span>
             </button>
-            <button type="button" role="tab" aria-selected="${track === 'bancos'}"
-              class="segmented-btn${track === 'bancos' ? ' active' : ''}" data-impl-track="bancos">
-              <span style="display:inline-flex;align-items:center;gap:7px">
-                ${icon('database', 15)}
-                Em Bancos de Dados e Sistemas
-              </span>
-            </button>
           </div>
         </div>
 
@@ -1112,9 +1105,13 @@ export function renderImplementationGuide(track) {
               <span class="impl-step-num">${esc(item.step)}</span>
               <h3>${esc(item.title)}</h3>
               <p>${esc(item.summary)}</p>
-              <p style="font-size:0.8rem;color:var(--text-muted);background:#f8fafc;padding:8px 10px;border-radius:8px;border:1px solid var(--border-light)">
+              ${
+                item.technicalNote
+                  ? `<p style="font-size:0.8rem;color:var(--text-muted);background:#f8fafc;padding:8px 10px;border-radius:8px;border:1px solid var(--border-light)">
                 ${esc(item.technicalNote)}
-              </p>
+              </p>`
+                  : ''
+              }
               <div class="impl-deliverable">
                 ${icon('check-circle', 13, '#0f766e')} ${esc(item.deliverable)}
               </div>

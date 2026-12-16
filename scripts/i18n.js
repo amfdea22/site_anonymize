@@ -41,44 +41,19 @@ const DICT = {
   'Novo': { en: 'New', es: 'Nuevo' },
   'Interativo': { en: 'Interactive', es: 'Interactivo' },
   'Tarjamento Irreversível': { en: 'Irreversible Redaction', es: 'Tachado Irreversible' },
-  'Ocultação definitiva em PDFs, textos, áudios e planilhas com auditoria.': {
-    en: 'Permanent redaction across PDFs, texts, audio, and spreadsheets with audit trail.',
-    es: 'Ocultación definitiva en PDF, textos, audios y hojas de cálculo con auditoría.',
-  },
-  'Visualizador Seguro de Processos': { en: 'Secure Case File Viewer', es: 'Visor Seguro de Expedientes' },
-  'Consulta sob demanda de autos extensos, controle por unidade e ICP-Brasil.': {
-    en: 'On-demand viewing of large case files, unit-based access control, and digital signatures.',
-    es: 'Consulta bajo demanda de expedientes extensos, control por unidad y firma digital.',
+  'Ocultação definitiva em PDFs, textos, docs, docx e planilhas com auditoria.': {
+    en: 'Permanent redaction across PDFs, texts, doc, docx, and spreadsheets with audit trail.',
+    es: 'Ocultación definitiva en PDF, textos, doc, docx y hojas de cálculo con auditoría.',
   },
   'OCR de Acervos': { en: 'Archive OCR', es: 'OCR de Archivos' },
   'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.': {
     en: 'Scanned documents and images batch-converted into searchable PDFs.',
     es: 'Documentos escaneados e imágenes convertidos por lotes en PDF buscables.',
   },
-  'IA Conversacional (RAG Local)': { en: 'Conversational AI (Local RAG)', es: 'IA Conversacional (RAG Local)' },
-  'Pergunte aos autos e receba respostas fundamentadas sem expor dados.': {
-    en: 'Ask questions to case files and get grounded answers without exposing data.',
-    es: 'Consulta expedientes y obtén respuestas fundamentadas sin exponer datos.',
-  },
-  'Extração Estruturada com IA': { en: 'AI Structured Extraction', es: 'Extracción Estructurada con IA' },
-  'Transforme lotes de PDFs, notas e espelhos em planilhas, CSV ou JSON.': {
-    en: 'Turn batches of PDFs, invoices, and reports into spreadsheets, CSV, or JSON.',
-    es: 'Transforma lotes de PDF, facturas e informes en hojas de cálculo, CSV o JSON.',
-  },
   'Anonimização Multiformato': { en: 'Multi-Format Anonymization', es: 'Anonimización Multiformato' },
   'PDF, texto livre, áudio, Excel com k-anonimato e dados sintéticos.': {
     en: 'PDF, free text, audio, Excel with k-anonymity, and synthetic data.',
     es: 'PDF, texto libre, audio, Excel con k-anonimato y datos sintéticos.',
-  },
-  'Proxy para Portais e Sites': { en: 'Portal & Website Proxy', es: 'Proxy para Portales y Sitios' },
-  'Sanitize automaticamente todo PDF publicado no seu portal sem código.': {
-    en: 'Automatically sanitize every PDF published on your portal with zero code.',
-    es: 'Sanitiza automáticamente cada PDF publicado en tu portal sin programar.',
-  },
-  'API REST & Conectores Nuvem': { en: 'REST API & Cloud Connectors', es: 'API REST y Conectores Cloud' },
-  'Integração com SEI, PJe, Drive, OneDrive, SSO/SAML e Regex.': {
-    en: 'Integration with SEI, PJe, Drive, OneDrive, SSO/SAML, and Regex.',
-    es: 'Integración con SEI, PJe, Drive, OneDrive, SSO/SAML y Regex.',
   },
   'Simulador Interativo ao Vivo': { en: 'Live Interactive Simulator', es: 'Simulador Interactivo en Vivo' },
   'Compare tarja falsa vs. remoção real e teste o Ctrl+C na hora.': {
@@ -86,9 +61,9 @@ const DICT = {
     es: 'Compara el tachado falso frente a la eliminación real y prueba Ctrl+C al instante.',
   },
   'Órgãos Públicos & LAI': { en: 'Public Sector & FOI (LAI)', es: 'Sector Público y LAI' },
-  'Transparência ativa, e-SIC/Fala.BR, SEI e conformidade com a Lei 12.527/2011.': {
-    en: 'Active transparency, FOI requests, SEI workflows, and Law 12.527/2011 compliance.',
-    es: 'Transparencia activa, solicitudes LAI, SEI y cumplimiento de la Ley 12.527/2011.',
+  'Transparência ativa, SEI e conformidade com a Lei 12.527/2011.': {
+    en: 'Active transparency, SEI workflows, and Law 12.527/2011 compliance.',
+    es: 'Transparencia activa, SEI y cumplimiento de la Ley 12.527/2011.',
   },
   'Jurídico & Tribunais': { en: 'Legal & Courts', es: 'Jurídico y Tribunales' },
   'Petições, sentenças, acórdãos, PJe e contratos em due diligence.': {
@@ -249,18 +224,14 @@ const DICT = {
 
   // Modular Suite & Multiformat (Autoral ANONYMIZE)
   'Arquitetura Modular ANONYMIZE': { en: 'ANONYMIZE Modular Architecture', es: 'Arquitectura Modular ANONYMIZE' },
-  'Da ingestão à publicação segura: 4 módulos integrados': {
-    en: 'From ingestion to safe publication: 4 integrated modules',
-    es: 'De la ingesta a la publicación segura: 4 módulos integrados',
+  'Da ingestão à publicação segura: 2 módulos integrados': {
+    en: 'From ingestion to safe publication: 2 integrated modules',
+    es: 'De la ingesta a la publicación segura: 2 módulos integrados',
   },
   'NÚCLEO DE PRIVACIDADE': { en: 'PRIVACY CORE', es: 'NÚCLEO DE PRIVACIDAD' },
-  'DIGITALIZAÇÃO EM ESCALA': { en: 'AT-SCALE OCR', es: 'DIGITALIZACIÓN A ESCALA' },
-  'CONSULTA PRIVADA • RAG': { en: 'PRIVATE Q&A • RAG', es: 'CONSULTA PRIVADA • RAG' },
-  'ESTRUTURAÇÃO': { en: 'STRUCTURING', es: 'ESTRUCTURACIÓN' },
+  'CONSULTA PRIVADA': { en: 'PRIVATE Q&A', es: 'CONSULTA PRIVADA' },
   'Motor de Sanitização Irreversível': { en: 'Irreversible Sanitization Engine', es: 'Motor de Sanitización Irreversible' },
-  'Reconhecimento Óptico (OCR)': { en: 'Optical Character Recognition (OCR)', es: 'Reconocimiento Óptico (OCR)' },
   'Assistente Documental Privado': { en: 'Private Document Assistant', es: 'Asistente Documental Privado' },
-  'Estruturador de Dados por IA': { en: 'AI Data Structurer', es: 'Estructurador de Datos por IA' },
   'Abrir simulador ao vivo': { en: 'Open live simulator', es: 'Abrir simulador en vivo' },
   'Explorar arquitetura': { en: 'Explore architecture', es: 'Explorar arquitectura' },
   'Ver fluxo técnico': { en: 'View technical flow', es: 'Ver flujo técnico' },

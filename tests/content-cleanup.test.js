@@ -20,17 +20,11 @@ test('plano Profissional nao expoe CTA de teste gratuito', () => {
   assert.ok(html.includes('Agendar Demonstração'), 'CTA do plano Enterprise sumiu');
 });
 
-test('suite tem 4 modulos sem Leitor Seguro de Autos', () => {
-  assert.equal(PRODUCT_SUITE.length, 4, 'suite deveria ter 4 modulos');
-  assert.ok(PRODUCT_SUITE.every((m) => m.title !== 'Leitor Seguro de Autos'), 'card removido ainda presente');
+test('suite tem 2 modulos sem Reconhecimento Optico (OCR) e Estruturador de Dados por IA', () => {
+  assert.equal(PRODUCT_SUITE.length, 2, 'suite deveria ter 2 modulos');
+  assert.ok(PRODUCT_SUITE.every((m) => m.title !== 'Reconhecimento Óptico (OCR)'), 'card OCR ainda presente');
+  assert.ok(PRODUCT_SUITE.every((m) => m.title !== 'Estruturador de Dados por IA'), 'card Estruturador ainda presente');
   const section = renderMultiformatAndSuite();
-  assert.ok(section.includes('4 módulos integrados'), 'titulo da suite nao foi atualizado');
-  assert.ok(!section.includes('5 módulos integrados'), 'titulo antigo de 5 modulos permanece');
-});
-
-test('card de OCR nao usa mais Neural', () => {
-  const ocr = PRODUCT_SUITE.find((m) => m.title.includes('OCR'));
-  assert.ok(ocr, 'card de OCR nao encontrado');
-  assert.equal(ocr.title, 'Reconhecimento Óptico (OCR)');
-  assert.ok(!ocr.title.includes('Neural'));
+  assert.ok(section.includes('2 módulos integrados'), 'titulo da suite nao foi atualizado');
+  assert.ok(!section.includes('4 módulos integrados'), 'titulo antigo de 4 modulos permanece');
 });

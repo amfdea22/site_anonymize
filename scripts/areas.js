@@ -2,12 +2,8 @@
 import { icon } from './icons.js';
 import { esc } from './sections.js';
 import {
-  CLOUD_INTEGRATIONS,
   INACTION_COSTS,
-  MULTIFORMAT_CAPABILITIES,
   PRODUCT_SUITE,
-  PROXY_PILLARS,
-  PROXY_PLATFORMS,
   REGEX_PATTERNS,
 } from './data.js';
 
@@ -194,7 +190,7 @@ export function renderMultiformatAndSuite() {
             ${icon('sparkles', 14)}
             Arquitetura Modular ANONYMIZE
           </span>
-          <h2 class="section-title">Da ingestão à publicação segura: 4 módulos integrados</h2>
+          <h2 class="section-title">Da ingestão à publicação segura: 2 módulos integrados</h2>
           <p class="section-subtitle">
             Construa uma esteira completa de governança documental — da digitalização com OCR à
             consulta privada por IA local, extração estruturada e sanitização irreversível em nuvem brasileira ou on-premises.
@@ -219,41 +215,11 @@ export function renderMultiformatAndSuite() {
         </div>
       </div>
     </section>
-
-    <section id="multiformato" class="section-light">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow eyebrow-light">
-            ${icon('layers', 14)}
-            Cobertura Multicanal de Arquivos
-          </span>
-          <h2 class="section-title">Privacidade estrutural para cada formato da sua operação</h2>
-          <p class="section-subtitle">
-            Dados pessoais circulam em muito mais do que contratos PDF. Centralize regras de detecção,
-            k-anonimato tabular, proteção de voz e geração sintética sob uma mesma trilha de auditoria.
-          </p>
-        </div>
-
-        <div class="multiformat-grid">
-          ${MULTIFORMAT_CAPABILITIES.map(
-            (cap) => `
-            <article class="multiformat-card">
-              <span class="multiformat-cat">
-                ${icon(cap.iconName, 15)}
-                ${esc(cap.category)}
-              </span>
-              <h3>${esc(cap.title)}</h3>
-              <p>${esc(cap.description)}</p>
-            </article>`
-          ).join('')}
-        </div>
-      </div>
-    </section>
   `;
 }
 
 /**
- * Interoperabilidade Corporativa, Conectores Nuvem, SSO e Motor de Regras Regex.
+ * Catálogo de padrões brasileiros customizáveis (Regex).
  * @param {string} regexFilter
  * @returns {string}
  */
@@ -267,154 +233,54 @@ export function renderIntegrationsAndRegex(regexFilter) {
   return `
     <section id="integracoes" class="section-light">
       <div class="container">
-        <div class="integrations-layout">
-          <div>
-            <span class="eyebrow eyebrow-light">
-              ${icon('plug', 14)}
-              Interoperabilidade &amp; Identidade
-            </span>
-            <h2 class="section-title">Interoperabilidade nativa com sua infraestrutura documental</h2>
-            <p class="section-subtitle">
-              A ANONYMIZE se acopla aos repositórios em nuvem, sistemas de processo eletrônico e
-              provedores de identidade corporativos sem criar cópias paralelas nem alterar sua governança de acesso.
-            </p>
-
-            <div class="cloud-grid">
-              ${CLOUD_INTEGRATIONS.map(
-                (cloud) => `
-                <div class="cloud-card">
-                  <strong>${esc(cloud.name)}</strong>
-                  <span>${esc(cloud.desc)}</span>
-                </div>`
-              ).join('')}
+        <div class="regex-panel" style="max-width:960px;margin:0 auto">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <div>
+              <span class="mono" style="font-size:0.72rem;color:var(--accent-blue);font-weight:700">DETECÇÃO HÍBRIDA: IA + REGEX</span>
+              <h3 style="margin:4px 0 0;font-size:1.18rem;font-weight:800">Catálogo de padrões brasileiros customizáveis</h3>
             </div>
-
-            <ul class="check-list" style="margin-bottom:24px">
-              <li>
-                ${icon('lock', 17, '#1d4ed8')}
-                <span><strong>Autenticação federada (Entra ID / SAML 2.0 / OIDC):</strong> controle de acesso por unidade organizacional e perfil de revisão.</span>
-              </li>
-              <li>
-                ${icon('terminal', 17, '#1d4ed8')}
-                <span><strong>API REST orientada a eventos:</strong> webhooks, filas em lote e manifesto JSON com evidência criptográfica SHA-256.</span>
-              </li>
-              <li>
-                ${icon('shield-check', 17, '#1d4ed8')}
-                <span><strong>Trilha auditável por operador e volume:</strong> histórico filtrável por período, regra aplicada e responsável pela aprovação.</span>
-              </li>
-            </ul>
-
-            <div style="display:flex;flex-wrap:wrap;gap:10px">
-              <button type="button" class="btn btn-dark-solid" data-open-modal="api-docs">
-                ${icon('code', 16)}
-                Ver exemplo da API REST
-              </button>
-              <button type="button" class="btn btn-outline-light" data-open-modal="demo">
-                Falar com engenharia de integração
-              </button>
-            </div>
+            <span class="status-pill status-positive" style="margin:0">Editável por política</span>
           </div>
 
-          <div class="regex-panel">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-              <div>
-                <span class="mono" style="font-size:0.72rem;color:var(--accent-blue);font-weight:700">DETECÇÃO HÍBRIDA: IA + REGEX</span>
-                <h3 style="margin:4px 0 0;font-size:1.18rem;font-weight:800">Catálogo de padrões brasileiros customizáveis</h3>
-              </div>
-              <span class="status-pill status-positive" style="margin:0">Editável por política</span>
-            </div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px" role="tablist" aria-label="Filtrar expressões regulares">
+            ${categories
+              .map(
+                (cat) => `
+              <button type="button" role="tab" aria-selected="${regexFilter === cat}"
+                class="segmented-btn${regexFilter === cat ? ' active' : ''}"
+                style="padding:6px 11px;font-size:0.76rem;border:1px solid var(--border-light)"
+                data-regex-filter="${cat}">
+                ${esc(cat)}
+              </button>`
+              )
+              .join('')}
+          </div>
 
-            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px" role="tablist" aria-label="Filtrar expressões regulares">
-              ${categories
-                .map(
-                  (cat) => `
-                <button type="button" role="tab" aria-selected="${regexFilter === cat}"
-                  class="segmented-btn${regexFilter === cat ? ' active' : ''}"
-                  style="padding:6px 11px;font-size:0.76rem;border:1px solid var(--border-light)"
-                  data-regex-filter="${cat}">
-                  ${esc(cat)}
-                </button>`
-                )
-                .join('')}
-            </div>
-
-            <div style="overflow-x:auto">
-              <table class="regex-table">
-                <thead>
+          <div style="overflow-x:auto">
+            <table class="regex-table">
+              <thead>
+                <tr>
+                  <th>Entidade</th>
+                  <th>Expressão Regular</th>
+                  <th>Exemplo</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${filtered
+                  .map(
+                    (rule) => `
                   <tr>
-                    <th>Entidade</th>
-                    <th>Expressão Regular</th>
-                    <th>Exemplo</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  ${filtered
-                    .map(
-                      (rule) => `
-                    <tr>
-                      <td>
-                        <strong>${esc(rule.name)}</strong>
-                        <div style="font-size:0.72rem;color:var(--text-muted)">${esc(rule.category)}</div>
-                      </td>
-                      <td><code class="regex-code">${esc(rule.pattern)}</code></td>
-                      <td class="mono" style="font-size:0.74rem;color:#0f766e">${esc(rule.sample)}</td>
-                    </tr>`
-                    )
-                    .join('')}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  `;
-}
-
-/**
- * Edge Privacy Gateway para Portais Públicos e Corporativos.
- * @returns {string}
- */
-export function renderPortalProxy() {
-  return `
-    <section id="proxy-portais" class="section-white">
-      <div class="container">
-        <div class="proxy-shell">
-          <span class="eyebrow eyebrow-dark" style="margin-bottom:14px">
-            ${icon('globe', 14)}
-            Edge Privacy Gateway • Proteção em Trânsito
-          </span>
-          <h2 style="margin:0 auto 14px;max-width:760px;font-size:clamp(1.8rem,3.2vw,2.6rem);font-weight:800;letter-spacing:-0.03em;line-height:1.14">
-            Gateway de privacidade em borda para portais públicos e corporativos
-          </h2>
-          <p style="margin:0 auto;max-width:710px;color:#cbd5e1;font-size:1.02rem;line-height:1.7">
-            Intercepte e sanitize automaticamente PDFs servidos no seu portal de transparência ou site
-            institucional antes da entrega ao navegador — <strong>sem reescrever o backend nem migrar seu acervo histórico</strong>.
-          </p>
-
-          <div class="proxy-platforms" aria-label="Servidores e plataformas suportadas">
-            ${PROXY_PLATFORMS.map((p) => `<span class="proxy-platform-pill">${esc(p)}</span>`).join('')}
-          </div>
-
-          <div class="proxy-pillars">
-            ${PROXY_PILLARS.map(
-              (pillar) => `
-              <article class="proxy-pillar-card">
-                <span style="color:#00d4ff">${icon(pillar.iconName, 22, '#00d4ff')}</span>
-                <h3>${esc(pillar.title)}</h3>
-                <p>${esc(pillar.description)}</p>
-              </article>`
-            ).join('')}
-          </div>
-
-          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="demo">
-              Ativar gateway no meu portal ${icon('arrow-right', 18)}
-            </button>
-            <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="api-docs">
-              ${icon('terminal', 17)}
-              Especificação para desenvolvedores
-            </button>
+                    <td>
+                      <strong>${esc(rule.name)}</strong>
+                      <div style="font-size:0.72rem;color:var(--text-muted)">${esc(rule.category)}</div>
+                    </td>
+                    <td><code class="regex-code">${esc(rule.pattern)}</code></td>
+                    <td class="mono" style="font-size:0.74rem;color:#0f766e">${esc(rule.sample)}</td>
+                  </tr>`
+                  )
+                  .join('')}
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
