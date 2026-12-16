@@ -1338,15 +1338,15 @@ function normalizeKey(text) {
 /** @type {PlanTier[]} */const PLAN_TIERS = [
   {
     id: 'starter',
-    name: 'Starter & Teste IA',
+    name: 'Starter',
     tagline: 'Para DPOs, advogados e servidores validarem o tarjamento irreversível em minutos.',
-    monthlyPrice: 'Grátis',
-    annualPrice: 'Grátis',
-    periodNote: 'Sem cartão de crédito • Início imediato',
-    ctaLabel: 'Criar conta grátis',
+    monthlyPrice: 'R$ 590',
+    annualPrice: 'R$ 490',
+    periodNote: '/mês • faturamento anual economiza 17% • Início imediato',
+    ctaLabel: 'Aderir ao plano',
     ctaAction: 'signup',
     features: [
-      'Até 50 páginas/mês com IA + OCR integrado',
+      'Até 500 páginas/mês com IA + OCR integrado',
       'Detecção automática de CPF, RG, nomes, e-mails e endereços',
       'Remoção real da camada de texto e limpeza de metadados',
       'Validador automático contra vazamento (teste Ctrl+C)',
@@ -1355,13 +1355,15 @@ function normalizeKey(text) {
   },
   {
     id: 'pro',
-    name: 'Profissional & Compliance',
+    name: 'Profissional',
     badge: 'Mais escolhido',
     highlighted: true,
     tagline: 'Para departamentos jurídicos, compliance, saúde e equipes com volume recorrente.',
-    monthlyPrice: 'R$ 590',
-    annualPrice: 'R$ 490',
+    monthlyPrice: 'R$ 1.500',
+    annualPrice: 'R$ 1.245',
     periodNote: '/mês • faturamento anual economiza 17%',
+    ctaLabel: 'Aderir ao plano',
+    ctaAction: 'demo',
     features: [
       'Até 5.000 páginas/mês em lote com fila prioritária',
       'IA para dados sensíveis (saúde/CID, menores, financeiro)',
@@ -1378,7 +1380,7 @@ function normalizeKey(text) {
     monthlyPrice: 'Sob consulta',
     annualPrice: 'Sob consulta',
     periodNote: 'Contratação pública (Lei 14.133) ou SLA corporativo',
-    ctaLabel: 'Agendar Demonstração',
+    ctaLabel: 'Aderir ao plano',
     ctaAction: 'demo',
     features: [
       'Volume ilimitado de páginas e processamento paralelo',
