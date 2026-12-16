@@ -666,7 +666,7 @@ export const PLAN_TIERS = [
   },
   {
     id: 'enterprise',
-    name: 'Enterprise & Governo',
+    name: 'Premium',
     badge: 'LAI • SEI • PJe',
     tagline: 'Para órgãos públicos, tribunais, bancos e grandes corporações em alta escala.',
     monthlyPrice: 'Sob consulta',
