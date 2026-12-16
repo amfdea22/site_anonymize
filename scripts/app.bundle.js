@@ -125,8 +125,7 @@ function brandMarkSvg(size = 36, uid = 'hdr') {
 
 /** @typedef {'pt' | 'en' | 'es'} LangCode */
 
-/** @type {Record<LangCode, { htmlLang: string, title: string }>} */
-const PAGE_META = {
+/** @type {Record<LangCode, { htmlLang: string, title: string }>} */const PAGE_META = {
   pt: {
     htmlLang: 'pt-BR',
     title: 'ANONYMIZE — Anonimização Irreversível de Dados e Tarjamento com IA | LGPD + LAI',
@@ -639,8 +638,7 @@ function normalizeKey(text) {
  * Aplica tradução sobre um nó DOM renderizado quando o idioma for EN ou ES.
  * @param {HTMLElement | null} root
  * @param {LangCode} lang
- */
-function translateElement(root, lang) {
+ */function translateElement(root, lang) {
   if (!root || lang === 'pt') return;
 
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
@@ -671,8 +669,7 @@ function translateElement(root, lang) {
  * Retorna a bandeira SVG minimalista e o rótulo de cada idioma.
  * @param {LangCode} activeLang
  * @returns {string}
- */
-function renderLanguageSwitcher(activeLang) {
+ */function renderLanguageSwitcher(activeLang) {
   /** @type {Array<{ code: LangCode, label: string, name: string, flag: string }>} */
   const langs = [
     {
@@ -789,16 +786,14 @@ function renderLanguageSwitcher(activeLang) {
  * @property {string} [legalRef]
  */
 
-/** @type {Record<EntityCategory, string>} */
-const CATEGORY_LABELS = {
+/** @type {Record<EntityCategory, string>} */const CATEGORY_LABELS = {
   identificacao: 'Identificação',
   documento: 'CPF / RG',
   sensivel: 'Saúde (Sensível)',
   financeiro: 'Bancário',
 };
 
-/** @type {RedactionEntity[]} */
-const HERO_ENTITIES = [
+/** @type {RedactionEntity[]} */const HERO_ENTITIES = [
   {
     id: 'nome',
     label: 'Nome Completo',
@@ -855,8 +850,7 @@ const HERO_ENTITIES = [
   },
 ];
 
-/** @type {ComparisonCriterion[]} */
-const COMPARISON_CRITERIA = [
+/** @type {ComparisonCriterion[]} */const COMPARISON_CRITERIA = [
   {
     id: 'reversivel',
     criterion: 'Reversível?',
@@ -967,8 +961,7 @@ const COMPARISON_CRITERIA = [
   },
 ];
 
-/** @type {AnonymizationTechnique[]} */
-const ANONYMIZATION_TECHNIQUES = [
+/** @type {AnonymizationTechnique[]} */const ANONYMIZATION_TECHNIQUES = [
   {
     id: 'generalizacao',
     name: 'Generalização',
@@ -1209,8 +1202,7 @@ const ANONYMIZATION_TECHNIQUES = [
   },
 ];
 
-/** @type {SectorSolution[]} */
-const SECTOR_SOLUTIONS = [
+/** @type {SectorSolution[]} */const SECTOR_SOLUTIONS = [
   {
     id: 'governo',
     sector: 'Setor Público & LAI',
@@ -1258,8 +1250,7 @@ const SECTOR_SOLUTIONS = [
   },
 ];
 
-/** @type {ImplementationStep[]} */
-const DATABASE_IMPLEMENTATION_STEPS = [
+/** @type {ImplementationStep[]} */const DATABASE_IMPLEMENTATION_STEPS = [
   {
     step: '01',
     title: 'Inventário e Mapeamento de Dados',
@@ -1302,8 +1293,7 @@ const DATABASE_IMPLEMENTATION_STEPS = [
   },
 ];
 
-/** @type {ImplementationStep[]} */
-const DOCUMENT_IMPLEMENTATION_STEPS = [
+/** @type {ImplementationStep[]} */const DOCUMENT_IMPLEMENTATION_STEPS = [
   {
     step: '01',
     title: 'Ingestão e OCR de Documentos',
@@ -1345,19 +1335,18 @@ const DOCUMENT_IMPLEMENTATION_STEPS = [
   },
 ];
 
-/** @type {PlanTier[]} */
-const PLAN_TIERS = [
+/** @type {PlanTier[]} */const PLAN_TIERS = [
   {
     id: 'starter',
-    name: 'Starter & Teste IA',
+    name: 'Starter',
     tagline: 'Para DPOs, advogados e servidores validarem o tarjamento irreversível em minutos.',
-    monthlyPrice: 'Grátis',
-    annualPrice: 'Grátis',
-    periodNote: 'Sem cartão de crédito • Início imediato',
-    ctaLabel: 'Criar conta grátis',
+    monthlyPrice: 'R$ 590',
+    annualPrice: 'R$ 490',
+    periodNote: '/mês • faturamento anual economiza 17% • Início imediato',
+    ctaLabel: 'Aderir ao plano',
     ctaAction: 'signup',
     features: [
-      'Até 50 páginas/mês com IA + OCR integrado',
+      'Até 500 páginas/mês com IA + OCR integrado',
       'Detecção automática de CPF, RG, nomes, e-mails e endereços',
       'Remoção real da camada de texto e limpeza de metadados',
       'Validador automático contra vazamento (teste Ctrl+C)',
@@ -1366,13 +1355,15 @@ const PLAN_TIERS = [
   },
   {
     id: 'pro',
-    name: 'Profissional & Compliance',
+    name: 'Profissional',
     badge: 'Mais escolhido',
     highlighted: true,
     tagline: 'Para departamentos jurídicos, compliance, saúde e equipes com volume recorrente.',
-    monthlyPrice: 'R$ 590',
-    annualPrice: 'R$ 490',
+    monthlyPrice: 'R$ 1.500',
+    annualPrice: 'R$ 1.245',
     periodNote: '/mês • faturamento anual economiza 17%',
+    ctaLabel: 'Aderir ao plano',
+    ctaAction: 'demo',
     features: [
       'Até 5.000 páginas/mês em lote com fila prioritária',
       'IA para dados sensíveis (saúde/CID, menores, financeiro)',
@@ -1389,7 +1380,7 @@ const PLAN_TIERS = [
     monthlyPrice: 'Sob consulta',
     annualPrice: 'Sob consulta',
     periodNote: 'Contratação pública (Lei 14.133) ou SLA corporativo',
-    ctaLabel: 'Agendar Demonstração',
+    ctaLabel: 'Aderir ao plano',
     ctaAction: 'demo',
     features: [
       'Volume ilimitado de páginas e processamento paralelo',
@@ -1402,8 +1393,7 @@ const PLAN_TIERS = [
   },
 ];
 
-/** @type {FaqItem[]} */
-const FAQ_ITEMS = [
+/** @type {FaqItem[]} */const FAQ_ITEMS = [
   {
     id: 'o-que-e',
     category: 'LGPD',
@@ -1470,8 +1460,7 @@ const FAQ_ITEMS = [
   },
 ];
 
-/** @type {Array<{ title: string, links: Array<{ label: string, href: string, action?: ModalType }> }>} */
-const FOOTER_GROUPS = [
+/** @type {Array<{ title: string, links: Array<{ label: string, href: string, action?: ModalType }> }>} */const FOOTER_GROUPS = [
   {
     title: 'Produtos',
     links: [
@@ -1531,8 +1520,7 @@ const FOOTER_GROUPS = [
  *     items: Array<{ title: string, desc: string, href: string, iconName: string, badge?: string, action?: ModalType }>
  *   }>
  * }>}
- */
-const NAV_MENUS = {
+ */const NAV_MENUS = {
   produtos: {
     label: 'Produtos',
     columns: [
@@ -1669,8 +1657,7 @@ const NAV_MENUS = {
 
 /**
  * Cards da área "Gargalo operacional da revisão manual".
- */
-const INACTION_COSTS = [
+ */const INACTION_COSTS = [
   {
     id: 'passivo-juridico',
     iconName: 'alert-triangle',
@@ -1702,8 +1689,7 @@ const INACTION_COSTS = [
 
 /**
  * Grade 3x2 de cobertura por formato e canal de entrada.
- */
-const MULTIFORMAT_CAPABILITIES = [
+ */const MULTIFORMAT_CAPABILITIES = [
   {
     category: 'AUTOS & PDFS',
     iconName: 'file-text',
@@ -1750,8 +1736,7 @@ const MULTIFORMAT_CAPABILITIES = [
 
 /**
  * Arquitetura modular de 2 componentes da plataforma ANONYMIZE.
- */
-const PRODUCT_SUITE = [
+ */const PRODUCT_SUITE = [
   {
     badge: 'NÚCLEO DE PRIVACIDADE',
     iconName: 'shield-check',
@@ -1774,8 +1759,7 @@ const PRODUCT_SUITE = [
 
 /**
  * Conectores de nuvem e autenticação corporativa.
- */
-const CLOUD_INTEGRATIONS = [
+ */const CLOUD_INTEGRATIONS = [
   { name: 'Google Drive', desc: 'Leitura e devolução de arquivos já sanitizados direto em diretórios corporativos.' },
   { name: 'Microsoft OneDrive', desc: 'Conexão direta com bibliotecas SharePoint e fluxos Microsoft 365.' },
   { name: 'Dropbox Business', desc: 'Sincronização segura de lotes para revisão de compliance e jurídico.' },
@@ -1784,8 +1768,7 @@ const CLOUD_INTEGRATIONS = [
 
 /**
  * Padrões de Expressões Regulares (Regex) prontos para auditoria e customização.
- */
-const REGEX_PATTERNS = [
+ */const REGEX_PATTERNS = [
   { name: 'CPF', category: 'Documento', pattern: '\\b\\d{3}\\.?\\d{3}\\.?\\d{3}-?\\d{2}\\b', sample: '384.912.608-45' },
   { name: 'RG / Registro', category: 'Documento', pattern: '\\b\\d{1,2}\\.?\\d{3}\\.?\\d{3}-?[0-9Xx]\\b', sample: '42.871.109-2' },
   { name: 'Cartão de Crédito', category: 'Financeiro', pattern: '\\b(?:\\d{4}[ -]?){3}\\d{4}\\b', sample: '4532 8910 2234 9012' },
@@ -1798,9 +1781,7 @@ const REGEX_PATTERNS = [
 
 /**
  * Plataformas compatíveis e pilares do Edge Privacy Gateway para Portais.
- */
-const PROXY_PLATFORMS = ['Nginx', 'Cloudflare', 'Apache', 'WordPress', 'Varnish', 'Tomcat'];
-const PROXY_PILLARS = [
+ */const PROXY_PLATFORMS = ['Nginx', 'Cloudflare', 'Apache', 'WordPress', 'Varnish', 'Tomcat'];const PROXY_PILLARS = [
   {
     iconName: 'zap',
     title: 'Camada de borda sem alterar o CMS',
@@ -1823,15 +1804,11 @@ const PROXY_PILLARS = [
 
 
 // @ts-check
-
-
-
 /**
  * Escapa texto para prevenir injeção HTML.
  * @param {string} value
  * @returns {string}
- */
-function esc(value) {
+ */function esc(value) {
   return value
     .replaceAll('&', '&amp;')
     .replaceAll('<', '&lt;')
@@ -1846,8 +1823,7 @@ function esc(value) {
  * @param {'produtos' | 'solucoes' | 'recursos' | null} [openMenu=null]
  * @param {'pt' | 'en' | 'es'} [activeLang='pt']
  * @returns {string}
- */
-function renderHeader(mobileOpen, openMenu = null, activeLang = 'pt') {
+ */function renderHeader(mobileOpen, openMenu = null, activeLang = 'pt') {
   /** @type {Array<'produtos' | 'solucoes' | 'recursos'>} */
   const menuKeys = ['produtos', 'solucoes', 'recursos'];
 
@@ -1977,8 +1953,7 @@ function renderHeader(mobileOpen, openMenu = null, activeLang = 'pt') {
  * Renderiza o Hero e o Simulador Interativo de Tarjamento.
  * @param {{ mode: 'original' | 'fake' | 'anonymize', categories: Record<string, boolean>, extractTested: boolean, scanning?: boolean, justRedacted?: boolean }} simState
  * @returns {string}
- */
-function renderHero(simState) {
+ */function renderHero(simState) {
   /** @type {Record<string, import('./data.js').RedactionEntity>} */
   const entityMap = {};
   /** @type {Record<string, number>} */
@@ -2188,8 +2163,7 @@ function renderHero(simState) {
 /**
  * Seção 2: Conceito & LGPD (Art. 5º, III).
  * @returns {string}
- */
-function renderConceptLgpd() {
+ */function renderConceptLgpd() {
   return `
     <section id="conceito-lgpd" class="section-light">
       <div class="container">
@@ -2298,8 +2272,7 @@ function renderConceptLgpd() {
  * Seção 3: Tabela Comparativa Interativa Anonimização vs. Pseudonimização.
  * @param {'all' | 'lgpd-focus' | 'reversibility'} view
  * @returns {string}
- */
-function renderComparison(view) {
+ */function renderComparison(view) {
   const rows =
     view === 'reversibility'
       ? COMPARISON_CRITERIA.filter((r) =>
@@ -2408,8 +2381,7 @@ function renderComparison(view) {
  * Seção 4: Abas das 6 Principais Técnicas de Anonimização.
  * @param {{ selectedId: string, kFactor: number, epsilon: number }} techState
  * @returns {string}
- */
-function renderTechniques(techState) {
+ */function renderTechniques(techState) {
   const active =
     ANONYMIZATION_TECHNIQUES.find((t) => t.id === techState.selectedId) ||
     ANONYMIZATION_TECHNIQUES[0];
@@ -2586,8 +2558,7 @@ function renderTechniques(techState) {
  * Seção 5: Anonimização de Documentos & Tarjamento Real vs. Falso.
  * @param {boolean} inspectLayer
  * @returns {string}
- */
-function renderDocumentRedaction(inspectLayer) {
+ */function renderDocumentRedaction(inspectLayer) {
   return `
     <section id="tarjamento-real" class="section-light">
       <div class="container">
@@ -2736,8 +2707,7 @@ function renderDocumentRedaction(inspectLayer) {
 /**
  * Seção 6: LGPD na Prática, Exceções (Art. 12, §1º) e Setor Público (LAI).
  * @returns {string}
- */
-function renderLgpdPracticeLai() {
+ */function renderLgpdPracticeLai() {
   return `
     <section id="setor-publico" class="section-white">
       <div class="container">
@@ -2876,8 +2846,7 @@ function renderLgpdPracticeLai() {
  * Seção 7: Guia Prático de Implementação (Bancos de Dados vs. Documentos).
  * @param {'documentos' | 'bancos'} track
  * @returns {string}
- */
-function renderImplementationGuide(track) {
+ */function renderImplementationGuide(track) {
   const steps = track === 'documentos' ? DOCUMENT_IMPLEMENTATION_STEPS : DATABASE_IMPLEMENTATION_STEPS;
 
   return `
@@ -2939,8 +2908,7 @@ function renderImplementationGuide(track) {
  * Seção de Planos.
  * @param {boolean} annual
  * @returns {string}
- */
-function renderPlans(annual) {
+ */function renderPlans(annual) {
   return `
     <section id="planos" class="section-dark">
       <div class="container">
@@ -3002,8 +2970,7 @@ function renderPlans(annual) {
  * Seção 8: FAQ Expansível (Acordeão Funcional e Acessível).
  * @param {{ filter: string, openIds: string[] }} faqState
  * @returns {string}
- */
-function renderFaq(faqState) {
+ */function renderFaq(faqState) {
   const categories = ['Todas', 'LGPD', 'Técnico', 'Documentos', 'Setor Público'];
   const visible =
     faqState.filter === 'Todas'
@@ -3080,8 +3047,7 @@ function renderFaq(faqState) {
 /**
  * Seção 9: Bloco Institucional ANONYMIZE & CTA Final.
  * @returns {string}
- */
-function renderInstitutionalCta() {
+ */function renderInstitutionalCta() {
   return `
     <section id="institucional" class="section-light">
       <div class="container">
@@ -3141,8 +3107,7 @@ function renderInstitutionalCta() {
 /**
  * Footer completo com todas as colunas institucionais, produtos, soluções, aprender, empresa e barra legal.
  * @returns {string}
- */
-function renderFooter() {
+ */function renderFooter() {
   return `
     <footer class="site-footer" id="contato">
       <div class="container">
@@ -3212,8 +3177,7 @@ function renderFooter() {
  * Para configurar seu número comercial, basta ajustar a constante WHATSAPP_NUMBER abaixo.
  * @param {'pt' | 'en' | 'es'} [lang='pt']
  * @returns {string}
- */
-function renderWhatsAppButton(lang = 'pt') {
+ */function renderWhatsAppButton(lang = 'pt') {
   const WHATSAPP_NUMBER = '5581997579346';
   const copy = {
     pt: {
@@ -3254,9 +3218,6 @@ function renderWhatsAppButton(lang = 'pt') {
 
 
 // @ts-check
-
-
-
 /**
  * Formata valor monetário em Real Brasileiro.
  * @param {number} value
@@ -3274,8 +3235,7 @@ function formatBRL(value) {
  * Área de Diagnóstico Operacional & Simulador de Retorno (ROI) — posicionada antes dos Planos.
  * @param {{ pagesPerMonth: number, hourlyCost: number, copied: boolean }} roiState
  * @returns {string}
- */
-function renderCostAndRoi(roiState) {
+ */function renderCostAndRoi(roiState) {
   const pagesPerYear = roiState.pagesPerMonth * 12;
   // Premissa técnica ANONYMIZE: 4,0 min/página no fluxo manual (leitura + tarja + revisão) e ganho conservador de 92%
   const manualHoursPerYear = (pagesPerYear * 4.0) / 60;
@@ -3430,8 +3390,7 @@ function renderCostAndRoi(roiState) {
 /**
  * Arquitetura Modular ANONYMIZE (4 Módulos primeiro) + Cobertura por Formato (ordem própria).
  * @returns {string}
- */
-function renderMultiformatAndSuite() {
+ */function renderMultiformatAndSuite() {
   return `
     <section id="suite-produtos" class="section-dark">
       <div class="container">
@@ -3472,8 +3431,7 @@ function renderMultiformatAndSuite() {
  * Catálogo de padrões brasileiros customizáveis (Regex).
  * @param {string} regexFilter
  * @returns {string}
- */
-function renderIntegrationsAndRegex(regexFilter) {
+ */function renderIntegrationsAndRegex(regexFilter) {
   const categories = ['Todos', 'Documento', 'Financeiro', 'Jurídico', 'Endereço', 'Contato'];
   const filtered =
     regexFilter === 'Todos'
@@ -3539,18 +3497,14 @@ function renderIntegrationsAndRegex(regexFilter) {
 }
 
 
-// @ts-check
-const TARGET_EMAIL = 'empresa.hubup@gmail.com';
-const TARGET_WHATSAPP = '5581997579346';
-const WEB3FORMS_ACCESS_KEY = 'c48a615a-6e70-49f9-9ead-c2be3a0c92e2';
+// @ts-checkconst TARGET_EMAIL = 'empresa.hubup@gmail.com';const TARGET_WHATSAPP = '5581997579346';const WEB3FORMS_ACCESS_KEY = 'c48a615a-6e70-49f9-9ead-c2be3a0c92e2';
 
 /**
  * Monta link mailto: completo com assunto e corpo formatados.
  * @param {string} subject
  * @param {string} body
  * @returns {string}
- */
-function buildMailtoHref(subject, body) {
+ */function buildMailtoHref(subject, body) {
   return `mailto:${TARGET_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
@@ -3558,8 +3512,7 @@ function buildMailtoHref(subject, body) {
  * Monta link wa.me com o resumo do orçamento.
  * @param {string} text
  * @returns {string}
- */
-function buildWhatsappHref(text) {
+ */function buildWhatsappHref(text) {
   return `https://wa.me/${TARGET_WHATSAPP}?text=${encodeURIComponent(text)}`;
 }
 
@@ -3576,8 +3529,7 @@ function buildWhatsappHref(text) {
  *   cookies: { analytics: boolean, functional: boolean }
  * }} modalState
  * @returns {string}
- */
-function renderModal(modalState) {
+ */function renderModal(modalState) {
   const {
     activeModal,
     submitting,
@@ -3862,11 +3814,6 @@ Content-Type: multipart/form-data
 
 
 // @ts-check
-
-
-
-
-
 const state = {
   /** @type {'pt' | 'en' | 'es'} */
   lang: 'pt',

@@ -13,11 +13,10 @@ test('hero nao tem CTA de teste gratuito nem selo Engenharia & API', () => {
   assert.ok(html.includes('Agendar Demonstração'), 'CTA de demonstração sumiu do hero');
 });
 
-test('plano Profissional nao expoe CTA de teste gratuito', () => {
+test('planos exibem CTA padrao de adesao sem teste gratuito', () => {
   const html = renderPlans(false);
   assert.ok(!html.includes('Testar IA Gratuitamente'), 'CTA de teste ainda no plano');
-  assert.ok(html.includes('Criar conta grátis'), 'CTA do plano Starter sumiu');
-  assert.ok(html.includes('Agendar Demonstração'), 'CTA do plano Enterprise sumiu');
+  assert.equal((html.match(/Aderir ao plano/g) || []).length, 3, 'todos os 3 planos devem ter botao Aderir ao plano');
 });
 
 test('suite tem 2 modulos sem Reconhecimento Optico (OCR) e Estruturador de Dados por IA', () => {
