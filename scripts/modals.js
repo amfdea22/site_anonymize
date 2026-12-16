@@ -80,7 +80,7 @@ export function renderModal(modalState) {
   const configs = {
     signup: {
       title: 'Criar conta grátis na ANONYMIZE',
-      subtitle: `Solicitação direcionada para ${TARGET_EMAIL} • Teste com até 50 páginas/mês e OCR neural.`,
+      subtitle: `Solicitação direcionada para ${TARGET_EMAIL} • Teste com até 50 páginas/mês e OCR.`,
       body: submittedMessage
         ? renderSubmittedView(
             submittedStatus === 'fallback'

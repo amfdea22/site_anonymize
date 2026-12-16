@@ -47,7 +47,7 @@
  * @property {string} title
  * @property {string} summary
  * @property {string} deliverable
- * @property {string} technicalNote
+ * @property {string} [technicalNote]
  *
  * @typedef {Object} PlanTier
  * @property {string} id
@@ -587,7 +587,7 @@ export const DATABASE_IMPLEMENTATION_STEPS = [
 export const DOCUMENT_IMPLEMENTATION_STEPS = [
   {
     step: '01',
-    title: 'Ingestão e OCR Neural de Documentos',
+    title: 'Ingestão e OCR de Documentos',
     summary:
       'Receber PDFs nativos, digitalizados, imagens ou autos completos (SEI/PJe), executando OCR de alta precisão para tornar legíveis carimbos, tabelas, rodapés e anexos.',
     deliverable: 'Documento Indexado com Coordenadas',
@@ -619,11 +619,10 @@ export const DOCUMENT_IMPLEMENTATION_STEPS = [
   },
   {
     step: '05',
-    title: 'Lote, API e Trilha de Auditoria',
+    title: 'Trilha de Auditoria',
     summary:
       'Processar centenas ou milhares de páginas simultaneamente com registro imutável de quem revisou, quais regras foram aplicadas, timestamp e hash SHA-256 do arquivo final.',
     deliverable: 'Relatório de Auditoria Criptográfica',
-    technicalNote: 'Integração nativa via API REST para fluxos do SEI, PJe, ERPs e GEDs.',
   },
 ];
 
@@ -655,15 +654,12 @@ export const PLAN_TIERS = [
     monthlyPrice: 'R$ 590',
     annualPrice: 'R$ 490',
     periodNote: '/mês • faturamento anual economiza 17%',
-    ctaLabel: 'Testar IA Gratuitamente',
-    ctaAction: 'signup',
     features: [
       'Até 5.000 páginas/mês em lote com fila prioritária',
       'IA para dados sensíveis (saúde/CID, menores, financeiro)',
       'Regras customizadas por política interna e glossário próprio',
       'Trilha de auditoria completa com hash SHA-256 por documento',
-      'Perfis de revisão multiusuário com controle de aprovação',
-      'Suporte técnico especializado e canal DPO',
+      'Suporte técnico especializado',
     ],
   },
   {
@@ -826,34 +822,16 @@ export const NAV_MENUS = {
         items: [
           {
             title: 'Tarjamento Irreversível',
-            desc: 'Ocultação definitiva em PDFs, textos, áudios e planilhas com auditoria.',
+            desc: 'Ocultação definitiva em PDFs, textos, docs, docx e planilhas com auditoria.',
             href: '#suite-produtos',
             iconName: 'shield-check',
             badge: 'Principal',
           },
           {
-            title: 'Visualizador Seguro de Processos',
-            desc: 'Consulta sob demanda de autos extensos, controle por unidade e ICP-Brasil.',
-            href: '#suite-produtos',
-            iconName: 'file-search',
-          },
-          {
-            title: 'OCR Neural de Acervos',
+            title: 'OCR de Acervos',
             desc: 'Digitalizados e imagens convertidos em lote para PDFs pesquisáveis.',
             href: '#suite-produtos',
             iconName: 'scan-text',
-          },
-          {
-            title: 'IA Conversacional (RAG Local)',
-            desc: 'Pergunte aos autos e receba respostas fundamentadas sem expor dados.',
-            href: '#suite-produtos',
-            iconName: 'bot',
-          },
-          {
-            title: 'Extração Estruturada com IA',
-            desc: 'Transforme lotes de PDFs, notas e espelhos em planilhas, CSV ou JSON.',
-            href: '#suite-produtos',
-            iconName: 'table',
           },
         ],
       },
@@ -865,19 +843,6 @@ export const NAV_MENUS = {
             desc: 'PDF, texto livre, áudio, Excel com k-anonimato e dados sintéticos.',
             href: '#multiformato',
             iconName: 'layers',
-          },
-          {
-            title: 'Proxy para Portais e Sites',
-            desc: 'Sanitize automaticamente todo PDF publicado no seu portal sem código.',
-            href: '#proxy-portais',
-            iconName: 'globe',
-            badge: 'Novo',
-          },
-          {
-            title: 'API REST & Conectores Nuvem',
-            desc: 'Integração com SEI, PJe, Drive, OneDrive, SSO/SAML e Regex.',
-            href: '#integracoes',
-            iconName: 'plug',
           },
           {
             title: 'Simulador Interativo ao Vivo',
@@ -897,7 +862,7 @@ export const NAV_MENUS = {
         items: [
           {
             title: 'Órgãos Públicos & LAI',
-            desc: 'Transparência ativa, e-SIC/Fala.BR, SEI e conformidade com a Lei 12.527/2011.',
+            desc: 'Transparência ativa, SEI e conformidade com a Lei 12.527/2011.',
             href: '#setor-publico',
             iconName: 'landmark',
           },
@@ -1065,7 +1030,7 @@ export const MULTIFORMAT_CAPABILITIES = [
 ];
 
 /**
- * Arquitetura modular de 5 componentes da plataforma ANONYMIZE.
+ * Arquitetura modular de 2 componentes da plataforma ANONYMIZE.
  */
 export const PRODUCT_SUITE = [
   {
@@ -1078,40 +1043,13 @@ export const PRODUCT_SUITE = [
     cta: 'Abrir simulador ao vivo',
   },
   {
-    badge: 'LEITURA CONTROLADA',
-    iconName: 'file-search',
-    title: 'Leitor Seguro de Autos',
-    description:
-      'Visualização rápida de processos extensos no navegador ou em rede fechada (on-premises), com busca instantânea, controle por lotação e validação ICP-Brasil.',
-    href: '#implementacao',
-    cta: 'Explorar arquitetura',
-  },
-  {
-    badge: 'DIGITALIZAÇÃO EM ESCALA',
-    iconName: 'scan-text',
-    title: 'Reconhecimento Óptico (OCR) Neural',
-    description:
-      'Transforma lotes de imagens, carimbos e acervos físicos digitalizados em PDFs pesquisáveis de alta precisão — eliminando pontos cegos na busca e no tarjamento.',
-    href: '#implementacao',
-    cta: 'Ver fluxo técnico',
-  },
-  {
-    badge: 'CONSULTA PRIVADA • RAG',
+    badge: 'CONSULTA PRIVADA',
     iconName: 'bot',
     title: 'Assistente Documental Privado',
     description:
       'Consulte autos complexos em linguagem natural com respostas rastreadas por página — inclusive operando em modelos locais sem trafegar arquivos para nuvens externas.',
     href: '#planos',
     cta: 'Ver opções de implantação',
-  },
-  {
-    badge: 'ESTRUTURAÇÃO',
-    iconName: 'table',
-    title: 'Estruturador de Dados por IA',
-    description:
-      'Extrai campos críticos de contratos, ofícios, notas fiscais e espelhos em lote, entregando planilhas limpas, CSV ou JSON conforme o esquema da sua operação.',
-    href: '#integracoes',
-    cta: 'Conhecer integrações',
   },
 ];
 

@@ -20,7 +20,6 @@ import {
   renderCostAndRoi,
   renderIntegrationsAndRegex,
   renderMultiformatAndSuite,
-  renderPortalProxy,
 } from './areas.js';
 import {
   TARGET_EMAIL,
@@ -130,7 +129,6 @@ function renderAll() {
   mount('slot-redaction', renderDocumentRedaction(state.inspectPdfLayer));
   mount('slot-lai', renderLgpdPracticeLai());
   mount('slot-integrations', renderIntegrationsAndRegex(state.regexFilter));
-  mount('slot-proxy', renderPortalProxy());
   mount('slot-implementation', renderImplementationGuide(state.implTrack));
   mount('slot-plans', renderPlans(state.annualBilling));
   mount('slot-faq', renderFaq(state.faq));

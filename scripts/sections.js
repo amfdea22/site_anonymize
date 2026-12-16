@@ -216,11 +216,7 @@ export function renderHero(simState) {
           </p>
 
           <div class="hero-cta-row">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup">
-              Testar a IA Gratuitamente
-              ${icon('arrow-right', 18)}
-            </button>
-            <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="demo">
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="demo">
               ${icon('calendar', 17)}
               Agendar Demonstração
             </button>
@@ -350,7 +346,7 @@ export function renderHero(simState) {
           <div class="sim-audit-footer">
             <span style="display:inline-flex;align-items:center;gap:6px">
               ${icon('scan-text', 13, '#38bdf8')}
-              OCR Neural + ${activeCount}/6 entidades selecionadas
+              OCR + ${activeCount}/6 entidades selecionadas
             </span>
             <span style="display:inline-flex;align-items:center;gap:6px">
               ${
@@ -372,7 +368,6 @@ export function renderHero(simState) {
           <span class="trust-pill">${icon('scale', 14, '#38bdf8')} Jurídico &amp; PJe/SEI</span>
           <span class="trust-pill">${icon('shield-check', 14, '#38bdf8')} Compliance &amp; DPO</span>
           <span class="trust-pill">${icon('file-search', 14, '#38bdf8')} Saúde &amp; Financeiro</span>
-          <span class="trust-pill">${icon('fingerprint', 14, '#38bdf8')} Engenharia &amp; API</span>
         </div>
       </div>
     </div>
@@ -1099,13 +1094,6 @@ export function renderImplementationGuide(track) {
                 Em Documentos (PDF / SEI / PJe)
               </span>
             </button>
-            <button type="button" role="tab" aria-selected="${track === 'bancos'}"
-              class="segmented-btn${track === 'bancos' ? ' active' : ''}" data-impl-track="bancos">
-              <span style="display:inline-flex;align-items:center;gap:7px">
-                ${icon('database', 15)}
-                Em Bancos de Dados e Sistemas
-              </span>
-            </button>
           </div>
         </div>
 
@@ -1117,9 +1105,13 @@ export function renderImplementationGuide(track) {
               <span class="impl-step-num">${esc(item.step)}</span>
               <h3>${esc(item.title)}</h3>
               <p>${esc(item.summary)}</p>
-              <p style="font-size:0.8rem;color:var(--text-muted);background:#f8fafc;padding:8px 10px;border-radius:8px;border:1px solid var(--border-light)">
+              ${
+                item.technicalNote
+                  ? `<p style="font-size:0.8rem;color:var(--text-muted);background:#f8fafc;padding:8px 10px;border-radius:8px;border:1px solid var(--border-light)">
                 ${esc(item.technicalNote)}
-              </p>
+              </p>`
+                  : ''
+              }
               <div class="impl-deliverable">
                 ${icon('check-circle', 13, '#0f766e')} ${esc(item.deliverable)}
               </div>
@@ -1178,11 +1170,15 @@ export function renderPlans(annual) {
                   )
                   .join('')}
               </ul>
-              <button type="button" class="btn ${plan.highlighted ? 'btn-primary' : 'btn-outline-dark'}"
+              ${
+                plan.ctaLabel
+                  ? `<button type="button" class="btn ${plan.highlighted ? 'btn-primary' : 'btn-outline-dark'}"
                 style="width:100%" data-open-modal="${plan.ctaAction}">
                 ${esc(plan.ctaLabel)}
                 ${icon('arrow-right', 16)}
-              </button>
+              </button>`
+                  : ''
+              }
             </article>`
           ).join('')}
         </div>
@@ -1290,7 +1286,7 @@ export function renderInstitutionalCta() {
             <p style="margin:0 0 16px;color:#cbd5e1;font-size:1.02rem;line-height:1.7">
               A <strong>ANONYMIZE</strong> nasceu para eliminar o dilema entre velocidade operacional
               e rigor jurídico. Unimos inteligência artificial especializada no contexto legal
-              brasileiro, OCR neural de alta precisão e sanitização estrutural irreversível de PDFs
+              brasileiro, OCR de alta precisão e sanitização estrutural irreversível de PDFs
               para que organizações públicas e privadas cumpram a LGPD e a LAI em escala — com
               governança ponta a ponta e zero vazamento na camada de texto.
             </p>
@@ -1300,10 +1296,6 @@ export function renderInstitutionalCta() {
             </p>
 
             <div style="display:flex;flex-wrap:wrap;gap:12px">
-              <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup">
-                Testar a IA Gratuitamente
-                ${icon('arrow-right', 18)}
-              </button>
               <button type="button" class="btn btn-outline-dark btn-lg" data-open-modal="demo">
                 ${icon('calendar', 17)}
                 Falar com um Especialista
